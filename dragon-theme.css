@@ -630,6 +630,36 @@ body {
 
 /* END V9 */
 
+/* V9.1 - MOBILE ANIMATION FIX */
+
+@media (pointer: coarse), (max-width: 768px) {
+
+    .col-md-9 h1:first-of-type {
+        animation: dragonTitleGlow 3s ease-in-out infinite alternate !important;
+    }
+
+    .col-md-9 h1:first-of-type::before {
+        animation: dragonFireGlow 4s ease-in-out infinite !important;
+    }
+
+    .col-md-9 h1:first-of-type::after {
+        animation: dragonFireLight 3s linear infinite !important;
+        opacity: .7;
+        -webkit-mask-image: radial-gradient(
+            ellipse at 50% 60%,
+            black 5%,
+            transparent 65%
+        );
+    }
+
+    body::after {
+        display: block !important;
+        animation: dragonEmbers 40s linear infinite !important;
+        opacity: .25;
+    }
+}
+
+
 
 
 
