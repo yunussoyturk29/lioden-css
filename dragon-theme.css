@@ -402,37 +402,29 @@ body {
     background: rgba(10, 13, 16, 0.70) !important;
 }
 
-/* V5 - MOBILE BACKGROUND FIX */
 
-@media screen and (max-width: 768px) {
+/* V6 - MOBILE DRAGON FIX */
+
+@media (pointer: coarse), (max-width: 768px) {
 
     html {
         background: #101215 !important;
     }
 
     body {
-        background: transparent !important;
-    }
-
-    body::before {
-        content: "";
-        position: fixed;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        background-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-bg.png");
-        background-size: cover;
-        background-position: 15% center;
-        background-repeat: no-repeat;
-        z-index: -1;
-        pointer-events: none;
+        background-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-bg.png") !important;
+        background-size: auto 100vh !important;
+        background-position: left top !important;
+        background-repeat: no-repeat !important;
+        background-attachment: fixed !important;
     }
 
     .container.main {
         background: transparent !important;
     }
 
-    .col-md-9 {
+    .col-md-9,
+    .col-md-9.col-xs-12 {
         background: rgba(10, 13, 16, 0.55) !important;
     }
 }
