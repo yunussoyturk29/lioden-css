@@ -1421,7 +1421,7 @@ body .container.main table.table:has(#lion_image) {
 
     body .container.main table.table:has(#lion_image) {
         background-size: 125% auto !important;
-        background-position: 100% center !important;
+        background-position: 118% center !important;
     }
 
 }
