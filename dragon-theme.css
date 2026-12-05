@@ -1420,7 +1420,7 @@ body .container.main table.table:has(#lion_image) {
 @media (min-width: 769px) and (pointer: fine) {
 
     body .container.main table.table:has(#lion_image) {
-        background-size: 175% auto !important;
+        background-size: 150% auto !important;
         background-position: 100% center !important;
     }
 
