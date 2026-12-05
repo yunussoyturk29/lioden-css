@@ -2334,6 +2334,102 @@ body .sidebar h3::after {
 
 /* END V19.3 */
 
+/* ======================================
+   V20 - DRAGON WINGS & FIRE CRYSTAL
+   ====================================== */
+
+/* SECTION SPACING */
+
+body .sidebar h3 {
+    position: relative !important;
+    padding-bottom: 38px !important;
+    margin-bottom: 8px !important;
+    border-bottom: none !important;
+    overflow: visible !important;
+}
+
+/* REMOVE OLD GOLD LINE */
+
+body .sidebar h3::before {
+    display: none !important;
+}
+
+/* DRAGON WING DIVIDER */
+
+body .sidebar h3::after {
+    content: "" !important;
+    display: block !important;
+    position: absolute !important;
+
+    left: 50% !important;
+    bottom: 0 !important;
+
+    transform: translateX(-50%) !important;
+
+    width: 95% !important;
+    height: 34px !important;
+
+    padding: 0 !important;
+
+    background:
+        url("https://yunussoyturk29.github.io/lioden-css/dragon-divider.png")
+        center center / contain no-repeat !important;
+
+    pointer-events: none !important;
+
+    filter: drop-shadow(
+        0 0 3px rgba(255,160,40,.35)
+    );
+
+    animation:
+        dragonCrystalGlow 4s ease-in-out infinite;
+}
+
+/* ANIMATED CRYSTAL GLOW */
+
+@keyframes dragonCrystalGlow {
+
+    0%, 100% {
+        filter:
+            brightness(1)
+            drop-shadow(0 0 2px #b46a2555);
+    }
+
+    50% {
+        filter:
+            brightness(1.25)
+            drop-shadow(0 0 6px #ffb43a99);
+    }
+}
+
+/* MOBILE SUPPORT */
+
+@media (pointer: coarse), (max-width: 768px) {
+
+    body .sidebar h3 {
+        padding-bottom: 30px !important;
+    }
+
+    body .sidebar h3::after {
+        width: 90% !important;
+        height: 28px !important;
+        bottom: 0 !important;
+
+        animation-duration: 5s;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    body .sidebar h3::after {
+        animation: none !important;
+    }
+}
+
+/* END V20 */
+
 
 
 
