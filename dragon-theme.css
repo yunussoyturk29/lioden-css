@@ -952,6 +952,94 @@ body .container.main div.mound-grid {
     box-shadow: 0 0 18px #a65b28 !important;
 }
 
+/* V12 - DRAGON KINGDOM */
+
+/* UNSORTED */
+
+.cave-grid img[src$="unsortedlionsbanner.png"] {
+    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-unsorted.jpg") !important;
+}
+
+/* NESTING */
+
+.cave-grid img[src$="nestingbanner.png"] {
+    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-nesting.jpg") !important;
+}
+
+/* PRIDE OVERVIEW */
+
+.cave-grid img[src$="overviewbanner.png"],
+.cave-grid img[src$="prideoverviewbanner.png"] {
+    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-pride.jpg") !important;
+}
+
+/* ACTIVE CAVES */
+
+.cave-grid img[src$="cavedefault.jpg"] {
+    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-cave.jpg") !important;
+}
+
+/* EMPTY CAVE SLOTS */
+
+.cave-grid img[src$="caveunused.jpg"] {
+    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-empty-cave.jpg") !important;
+}
+
+/* BEETLE MOUNDS */
+
+.mound-grid img[src$="beetleunsorted.png"],
+.mound-grid img[src$="beetlemound.png"] {
+    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-mound.jpg") !important;
+}
+
+/* CREATE MOUND */
+
+.mound-grid img[src$="addbeetlemound.png"] {
+    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-empty-mound.jpg") !important;
+}
+
+/* RESPONSIVE CAVE IMAGES */
+
+body .container.main .cave-grid img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 2 / 1;
+    object-fit: cover !important;
+    border: 0 !important;
+    border-radius: 2px !important;
+    box-shadow: none !important;
+    filter: none !important;
+}
+
+/* TOP THREE CAVE BANNERS */
+
+body .container.main .cave-grid img[src$="unsortedlionsbanner.png"],
+body .container.main .cave-grid img[src$="nestingbanner.png"],
+body .container.main .cave-grid img[src$="overviewbanner.png"],
+body .container.main .cave-grid img[src$="prideoverviewbanner.png"] {
+    aspect-ratio: 3 / 1;
+}
+
+/* RESPONSIVE MOUND IMAGES */
+
+body .container.main .mound-grid img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 130px !important;
+    height: auto !important;
+    aspect-ratio: 13 / 8;
+    object-fit: cover !important;
+    margin: 4px auto !important;
+    border: 0 !important;
+    border-radius: 2px !important;
+    box-shadow: none !important;
+    filter: none !important;
+}
+
+/* END V12 */
+
 
 
 
