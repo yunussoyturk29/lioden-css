@@ -1404,6 +1404,17 @@ body .container.main table.table:has(#lion_image) {
     background-position: 42% center !important;
 }
 
+/* V15.4 - THRONE CENTER FIX */
+
+@media (min-width: 769px) and (pointer: fine) {
+
+    body .container.main table.table:has(#lion_image) {
+        background-size: 200% auto !important;
+        background-position: 100% center !important;
+    }
+
+}
+
 
 
 
