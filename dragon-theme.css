@@ -1376,6 +1376,70 @@ body .container.main table.table:has(#lion_image) .right {
 
 /* END V15 */
 
+/* V15.1 - ROYAL THRONE FIX */
+
+body .container.main table.table:has(#lion_image) {
+    background: #131416 !important;
+}
+
+/* VISIBLE THRONE BANNER */
+
+body .container.main table.table:has(#lion_image) .top::before {
+    content: "";
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 1;
+
+    background: url("https://yunussoyturk29.github.io/lioden-css/dragon-throne.png")
+        center center / cover no-repeat !important;
+
+    margin-bottom: 15px;
+    border: 1px solid #c59b58;
+    border-radius: 4px;
+
+    box-shadow:
+        0 0 0 2px #21170e,
+        0 0 18px rgba(255,110,0,.35);
+
+    animation: royalThroneGlow 5s ease-in-out infinite;
+}
+
+@keyframes royalThroneGlow {
+    0%, 100% {
+        filter: brightness(1);
+    }
+    50% {
+        filter: brightness(1.15);
+    }
+}
+
+/* ROYAL STATISTICS */
+
+body .container.main table.table:has(#lion_image) .left {
+    background: #261e16 !important;
+}
+
+body .container.main table.table:has(#lion_image) .right {
+    background: #131416 !important;
+}
+
+/* MOBILE */
+
+@media (pointer: coarse), (max-width: 768px) {
+    body .container.main table.table:has(#lion_image) .top::before {
+        aspect-ratio: 3 / 1;
+        background-size: contain !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body .container.main table.table:has(#lion_image) .top::before {
+        animation: none !important;
+    }
+}
+
+/* END V15.1 */
+
 
 
 
