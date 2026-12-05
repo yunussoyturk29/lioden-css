@@ -379,11 +379,19 @@ h1 {
     text-shadow: 0 2px 8px black !important;
 }
 
-/* V3 - REALISTIC DRAGON BACKGROUND */
 
-html, body {
-    background: #101215 url("dragon-bg.png")
-        center center / cover no-repeat fixed !important;
+/* V4 - DRAGON BACKGROUND FIX */
+
+html {
+    background: #101215 !important;
+}
+
+body {
+    background-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-bg.png?v=4") !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
 }
 
 .container.main {
@@ -391,6 +399,6 @@ html, body {
 }
 
 .col-md-9 {
-    background: rgba(10, 13, 16, 0.78) !important;
+    background: rgba(10, 13, 16, 0.70) !important;
 }
 
