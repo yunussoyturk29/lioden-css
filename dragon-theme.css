@@ -925,6 +925,34 @@ body {
 
 /* END V11 */
 
+/* V11.1 - CAVE FRAME FIX */
+
+body .container.main div.cave-grid,
+body .container.main div.mound-grid {
+    background: #151719 !important;
+    border: 2px solid #a17b47 !important;
+    border-radius: 5px !important;
+
+    box-shadow:
+        0 0 0 2px #211810,
+        0 0 0 3px #6e4c29,
+        0 4px 12px #000 !important;
+
+    color: #f2d29b !important;
+}
+
+.cave-grid img,
+.mound-grid img {
+    border-radius: 2px !important;
+    box-shadow: none !important;
+}
+
+.cave-grid:hover,
+.mound-grid:hover {
+    box-shadow: 0 0 18px #a65b28 !important;
+}
+
+
 
 
 
