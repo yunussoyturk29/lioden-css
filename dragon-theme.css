@@ -1,390 +1,220 @@
-/* =========================================================
-   LIODEN DRAGON DEN THEME
-   Dark fantasy / realistic dragon version
-   İlk deneme sürümü
-   ========================================================= */
+/* AI-assisted CSS — Dragon Den Theme */
 
-/* ---------- FONTLAR ---------- */
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Libre+Baskerville:wght@400;700&display=swap');
 
-/* ---------- GENEL ARKA PLAN ---------- */
 html, body {
-    background:
-        linear-gradient(rgba(10, 8, 8, 0.72), rgba(10, 8, 8, 0.82)),
-        url('https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1600&q=80') center center / cover fixed no-repeat !important;
+    background: linear-gradient(rgba(10,8,8,.72),rgba(10,8,8,.82)),url('https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1600&q=80') center center / cover fixed no-repeat !important;
     color: #e8dcc2 !important;
     font-family: 'Libre Baskerville', serif !important;
 }
 
-/* Ana içerik alanı */
 .container.main, .container, .content {
     background: transparent !important;
 }
 
-/* ---------- ÜST BAR / MENÜLER ---------- */
-.navbar,
-.topbar,
-#header,
-header {
-    background: linear-gradient(180deg, rgba(22,18,18,0.95), rgba(10,10,10,0.92)) !important;
-    border-bottom: 1px solid rgba(187, 145, 74, 0.65) !important;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.55) !important;
+.navbar, .topbar, #header, header {
+    background: linear-gradient(180deg,rgba(22,18,18,.95),rgba(10,10,10,.92)) !important;
+    border-bottom: 1px solid rgba(187,145,74,.65) !important;
+    box-shadow: 0 6px 18px rgba(0,0,0,.55) !important;
 }
 
-.navbar a,
-.topbar a,
-#header a,
-header a,
-.breadcrumb a,
-.nav a {
+.navbar a, .topbar a, #header a, header a, .breadcrumb a, .nav a {
     color: #e4c98f !important;
     font-family: 'Cinzel', serif !important;
-    text-shadow: 0 0 6px rgba(0,0,0,0.6) !important;
+    text-shadow: 0 0 6px rgba(0,0,0,.6) !important;
 }
 
-.navbar a:hover,
-.topbar a:hover,
-#header a:hover,
-header a:hover,
-.breadcrumb a:hover,
-.nav a:hover {
+.navbar a:hover, .topbar a:hover, #header a:hover, header a:hover, .breadcrumb a:hover, .nav a:hover {
     color: #fff1c7 !important;
-    text-shadow: 0 0 10px rgba(255, 215, 140, 0.65) !important;
+    text-shadow: 0 0 10px rgba(255,215,140,.65) !important;
 }
 
-/* ---------- BAŞLIKLAR ---------- */
-h1, h2, h3, h4, h5, h6,
-.panel-heading,
-.card-header {
+h1,h2,h3,h4,h5,h6,.panel-heading,.card-header {
     font-family: 'Cinzel', serif !important;
     color: #f2d79c !important;
     letter-spacing: 1px !important;
-    text-shadow: 0 1px 0 #000, 0 0 8px rgba(201, 153, 70, 0.25) !important;
+    text-shadow: 0 1px 0 #000,0 0 8px rgba(201,153,70,.25) !important;
 }
 
-/* ---------- PANEL VE KUTULAR ---------- */
-.panel,
-.card,
-.box,
-.table,
-.table-responsive,
-.feature,
-.comment-box,
-div[style*="background"],
-.well {
-    background: linear-gradient(180deg, rgba(22,17,17,0.88), rgba(10,10,10,0.82)) !important;
-    border: 1px solid rgba(173, 128, 57, 0.65) !important;
+.panel,.card,.box,.table,.table-responsive,.feature,.comment-box,div[style*="background"],.well {
+    background: linear-gradient(180deg,rgba(22,17,17,.88),rgba(10,10,10,.82)) !important;
+    border: 1px solid rgba(173,128,57,.65) !important;
     border-radius: 16px !important;
-    box-shadow:
-        0 10px 30px rgba(0,0,0,0.45),
-        inset 0 0 0 1px rgba(255, 226, 170, 0.06) !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,226,170,.06) !important;
     color: #eadfc8 !important;
     overflow: hidden !important;
 }
 
-/* Panel başlıkları */
-.panel-heading,
-.card-header,
-.table .top,
-.feature h2,
-.feature h3 {
-    background: linear-gradient(90deg, rgba(88,55,18,0.55), rgba(30,20,14,0.35)) !important;
-    border-bottom: 1px solid rgba(201, 153, 70, 0.45) !important;
+.panel-heading,.card-header,.table .top,.feature h2,.feature h3 {
+    background: linear-gradient(90deg,rgba(88,55,18,.55),rgba(30,20,14,.35)) !important;
+    border-bottom: 1px solid rgba(201,153,70,.45) !important;
     color: #f2d79c !important;
     padding-top: 10px !important;
     padding-bottom: 10px !important;
 }
 
-/* ---------- YAZILAR ---------- */
-p, span, div, td, th, li, small {
-    color: #eadfc8 !important;
+p,span,div,td,th,li,small {color:#eadfc8 !important}
+.text-muted,small,.text-center small {color:#c3b394 !important}
+a {color:#e0b96b !important;transition:all .25s ease !important}
+a:hover {color:#fff0c2 !important;text-decoration:none !important}
+
+.table,.table-striped,.table-bordered {
+    background: rgba(20,15,15,.82) !important;
 }
 
-.text-muted,
-small,
-.text-center small {
-    color: #c3b394 !important;
-}
-
-/* ---------- LİNKLER ---------- */
-a {
-    color: #e0b96b !important;
-    transition: all 0.25s ease !important;
-}
-
-a:hover {
-    color: #fff0c2 !important;
-    text-decoration: none !important;
-}
-
-/* ---------- TABLOLAR ---------- */
-.table,
-.table-striped,
-.table-bordered {
-    background: rgba(20, 15, 15, 0.82) !important;
-}
-
-.table th,
-.table td {
-    border-color: rgba(173, 128, 57, 0.25) !important;
+.table th,.table td {
+    border-color: rgba(173,128,57,.25) !important;
     background: transparent !important;
 }
 
-.table-striped tbody tr:nth-of-type(odd) {
-    background: rgba(255, 224, 168, 0.035) !important;
-}
+.table-striped tbody tr:nth-of-type(odd) {background:rgba(255,224,168,.035) !important}
+.table-hover tbody tr:hover {background:rgba(255,214,120,.08) !important}
 
-.table-hover tbody tr:hover {
-    background: rgba(255, 214, 120, 0.08) !important;
-}
-
-/* ---------- BUTONLAR ---------- */
-button,
-.btn,
-input[type="submit"],
-input[type="button"] {
-    background: linear-gradient(180deg, #7a5727, #4f3417) !important;
+button,.btn,input[type="submit"],input[type="button"] {
+    background: linear-gradient(180deg,#7a5727,#4f3417) !important;
     color: #f8ecd0 !important;
     border: 1px solid #c49a52 !important;
     border-radius: 12px !important;
-    font-family: 'Cinzel', serif !important;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.3) !important;
-    transition: all 0.25s ease !important;
+    font-family: 'Cinzel',serif !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,.3) !important;
+    transition: all .25s ease !important;
 }
 
-button:hover,
-.btn:hover,
-input[type="submit"]:hover,
-input[type="button"]:hover {
-    background: linear-gradient(180deg, #9a7237, #64411d) !important;
+button:hover,.btn:hover,input[type="submit"]:hover,input[type="button"]:hover {
+    background: linear-gradient(180deg,#9a7237,#64411d) !important;
     color: #fff6de !important;
-    box-shadow: 0 0 14px rgba(255, 199, 92, 0.28) !important;
+    box-shadow: 0 0 14px rgba(255,199,92,.28) !important;
     transform: translateY(-1px);
 }
 
-/* ---------- INPUT / FORM ---------- */
-input,
-textarea,
-select {
-    background: rgba(20, 16, 16, 0.88) !important;
+input,textarea,select {
+    background: rgba(20,16,16,.88) !important;
     color: #f1e7d0 !important;
-    border: 1px solid rgba(191, 148, 78, 0.55) !important;
+    border: 1px solid rgba(191,148,78,.55) !important;
     border-radius: 10px !important;
 }
 
-input:focus,
-textarea:focus,
-select:focus {
+input:focus,textarea:focus,select:focus {
     outline: none !important;
-    box-shadow: 0 0 10px rgba(225, 180, 93, 0.25) !important;
+    box-shadow: 0 0 10px rgba(225,180,93,.25) !important;
     border-color: #d1a257 !important;
 }
 
-/* ---------- BREADCRUMB ---------- */
 .breadcrumb {
-    background: rgba(16, 12, 12, 0.75) !important;
-    border: 1px solid rgba(173, 128, 57, 0.45) !important;
+    background: rgba(16,12,12,.75) !important;
+    border: 1px solid rgba(173,128,57,.45) !important;
     border-radius: 12px !important;
 }
 
-/* ---------- SEKME / TABLAR ---------- */
-.nav-tabs,
-.nav-pills {
-    border-bottom: 1px solid rgba(173, 128, 57, 0.35) !important;
-}
+.nav-tabs,.nav-pills {border-bottom:1px solid rgba(173,128,57,.35) !important}
 
-.nav-tabs > li > a,
-.nav-pills > li > a {
-    background: rgba(18, 14, 14, 0.7) !important;
+.nav-tabs>li>a,.nav-pills>li>a {
+    background: rgba(18,14,14,.7) !important;
     color: #e4c98f !important;
-    border: 1px solid rgba(173, 128, 57, 0.3) !important;
+    border: 1px solid rgba(173,128,57,.3) !important;
     border-radius: 12px 12px 0 0 !important;
     margin-right: 4px !important;
-    font-family: 'Cinzel', serif !important;
+    font-family: 'Cinzel',serif !important;
 }
 
-.nav-tabs > li > a:hover,
-.nav-pills > li > a:hover,
-.nav-tabs > li.active > a,
-.nav-pills > li.active > a {
-    background: linear-gradient(180deg, rgba(89,57,24,0.95), rgba(33,24,18,0.95)) !important;
+.nav-tabs>li>a:hover,.nav-pills>li>a:hover,.nav-tabs>li.active>a,.nav-pills>li.active>a {
+    background: linear-gradient(180deg,rgba(89,57,24,.95),rgba(33,24,18,.95)) !important;
     color: #fff0c2 !important;
 }
 
-/* ---------- GÖRSELLER ---------- */
 img {
     border-radius: 12px !important;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.25) !important;
+    box-shadow: 0 6px 18px rgba(0,0,0,.25) !important;
 }
 
-img:hover {
-    filter: brightness(1.03);
+img:hover {filter:brightness(1.03)}
+
+img[src*="lion"],img[src*="dynasty"],img[src*="cave"],img[src*="avatars"],img[src*="player"] {
+    border: 1px solid rgba(201,153,70,.55) !important;
+    box-shadow: 0 6px 20px rgba(0,0,0,.35),0 0 10px rgba(255,203,112,.12) !important;
 }
 
-/* ---------- ASLAN / PROFİL GÖRSELLERİ ---------- */
-img[src*="lion"],
-img[src*="dynasty"],
-img[src*="cave"],
-img[src*="avatars"],
-img[src*="player"] {
-    border: 1px solid rgba(201, 153, 70, 0.55) !important;
-    box-shadow:
-        0 6px 20px rgba(0,0,0,0.35),
-        0 0 10px rgba(255, 203, 112, 0.12) !important;
-}
+::-webkit-scrollbar {width:10px;height:10px}
+::-webkit-scrollbar-track {background:rgba(15,12,12,.9)}
+::-webkit-scrollbar-thumb {background:linear-gradient(180deg,#7b5626,#4a3014);border-radius:10px}
+::-webkit-scrollbar-thumb:hover {background:linear-gradient(180deg,#9c7340,#5d3b18)}
 
-/* ---------- SCROLLBAR ---------- */
-::-webkit-scrollbar {
-    width: 10px;
-    height: 10px;
-}
-
-::-webkit-scrollbar-track {
-    background: rgba(15, 12, 12, 0.9);
-}
-
-::-webkit-scrollbar-thumb {
-    background: linear-gradient(180deg, #7b5626, #4a3014);
-    border-radius: 10px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-    background: linear-gradient(180deg, #9c7340, #5d3b18);
-}
-
-/* ---------- ÖZEL VURGU KUTULARI ---------- */
-blockquote,
-.alert,
-.alert-info,
-.alert-success,
-.alert-warning {
-    background: rgba(40, 28, 18, 0.55) !important;
-    border: 1px solid rgba(196, 154, 82, 0.45) !important;
+blockquote,.alert,.alert-info,.alert-success,.alert-warning {
+    background: rgba(40,28,18,.55) !important;
+    border: 1px solid rgba(196,154,82,.45) !important;
     color: #f3e5c5 !important;
     border-radius: 14px !important;
 }
 
-/* ---------- FOOTER ---------- */
-footer,
-#footer {
-    background: rgba(10,10,10,0.92) !important;
-    border-top: 1px solid rgba(173, 128, 57, 0.45) !important;
+footer,#footer {
+    background: rgba(10,10,10,.92) !important;
+    border-top: 1px solid rgba(173,128,57,.45) !important;
     color: #bfae8c !important;
 }
 
-footer a,
-#footer a {
-    color: #d8b56f !important;
-}
+footer a,#footer a {color:#d8b56f !important}
+.panel-body,.card-body,.feature,.well,.table-responsive {padding:14px !important}
 
-/* ---------- İÇERİK ORTALAMA / BOŞLUK ---------- */
-.panel-body,
-.card-body,
-.feature,
-.well,
-.table-responsive {
-    padding: 14px !important;
-}
-
-/* ---------- HAFİF PARILTI EFEKTİ ---------- */
-.panel::before,
-.card::before,
-.well::before {
+.panel::before,.card::before,.well::before {
     content: "";
     display: block;
     height: 1px;
     width: 100%;
-    background: linear-gradient(to right, transparent, rgba(255,224,168,0.18), transparent);
+    background: linear-gradient(to right,transparent,rgba(255,224,168,.18),transparent);
 }
 
-/* ---------- MOBİL UYUM ---------- */
-@media (max-width: 768px) {
-    html, body {
-        background-attachment: scroll !important;
-        background-position: center top !important;
-    }
-
-    .panel,
-    .card,
-    .box,
-    .table,
-    .table-responsive,
-    .well {
-        border-radius: 12px !important;
-    }
-
-    h1, h2, h3, h4 {
-        font-size: 90% !important;
-       
-    }
+@media(max-width:768px) {
+    html,body {background-attachment:scroll !important;background-position:center top !important}
+    .panel,.card,.box,.table,.table-responsive,.well {border-radius:12px !important}
+    h1,h2,h3,h4 {font-size:90% !important}
 }
-
-/* DRAGON THEME V2 - FIX */
 
 .container.main {
-    background: rgba(10, 12, 14, 0.35) !important;
+    background: rgba(10,12,14,.35) !important;
     border: 1px solid #6e593a !important;
 }
 
-.col-md-9,
-.col-md-9.col-xs-12 {
-    background: rgba(13, 16, 19, 0.78) !important;
+.col-md-9,.col-md-9.col-xs-12 {
+    background: rgba(13,16,19,.78) !important;
     color: #e8dcc2 !important;
 }
 
-.sidebar.col-md-3 {
-    background: transparent !important;
-}
+.sidebar.col-md-3 {background:transparent !important}
 
-.table, .panel, .well, .feature {
-    background: rgba(18, 21, 24, 0.88) !important;
+.table,.panel,.well,.feature {
+    background: rgba(18,21,24,.88) !important;
     border-radius: 5px !important;
     box-shadow: none !important;
     border: 1px solid #776043 !important;
 }
 
-td, th, .left, .right, .bottom {
-    background: rgba(22, 25, 28, 0.75) !important;
+td,th,.left,.right,.bottom {
+    background: rgba(22,25,28,.75) !important;
     color: #e8dcc2 !important;
 }
 
-.top, .panel-heading {
-    background: linear-gradient(90deg, #382d20, #17191c) !important;
+.top,.panel-heading {
+    background: linear-gradient(90deg,#382d20,#17191c) !important;
     color: #e8c88d !important;
 }
 
-.comment, .comment:nth-child(odd),
-.comment:nth-child(even) {
+.comment,.comment:nth-child(odd),.comment:nth-child(even) {
     background: #191c20 !important;
     color: #e8dcc2 !important;
 }
 
-.progress {
-    background: #292929 !important;
-    border: 1px solid #776043 !important;
-}
-
-.progress-bar {
-    background: linear-gradient(90deg, #60401e, #c39a55) !important;
-}
+.progress {background:#292929 !important;border:1px solid #776043 !important}
+.progress-bar {background:linear-gradient(90deg,#60401e,#c39a55) !important}
 
 .alert {
-    background: rgba(30, 27, 24, 0.9) !important;
+    background: rgba(30,27,24,.9) !important;
     color: #e8dcc2 !important;
     border-radius: 5px !important;
 }
 
-h1 {
-    color: #e8c88d !important;
-    text-shadow: 0 2px 8px black !important;
-}
+h1 {color:#e8c88d !important;text-shadow:0 2px 8px black !important}
 
-
-/* V4 - DRAGON BACKGROUND FIX */
-
-html {
-    background: #101215 !important;
-}
+html {background:#101215 !important}
 
 body {
     background-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-bg.png?v=4") !important;
@@ -394,23 +224,11 @@ body {
     background-attachment: fixed !important;
 }
 
-.container.main {
-    background: rgba(8, 10, 12, 0.15) !important;
-}
+.container.main {background:rgba(8,10,12,.15) !important}
+.col-md-9 {background:rgba(10,13,16,.70) !important}
 
-.col-md-9 {
-    background: rgba(10, 13, 16, 0.70) !important;
-}
-
-
-/* V6 - MOBILE DRAGON FIX */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    html {
-        background: #101215 !important;
-    }
-
+@media(pointer:coarse),(max-width:768px) {
+    html {background:#101215 !important}
     body {
         background-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-bg.png") !important;
         background-size: auto 100vh !important;
@@ -418,98 +236,54 @@ body {
         background-repeat: no-repeat !important;
         background-attachment: fixed !important;
     }
-
-    .container.main {
-        background: transparent !important;
-    }
-
-    .col-md-9,
-    .col-md-9.col-xs-12 {
-        background: rgba(10, 13, 16, 0.55) !important;
-    }
+    .container.main {background:transparent !important}
+    .col-md-9,.col-md-9.col-xs-12 {background:rgba(10,13,16,.55) !important}
 }
-
-/* V8 - FIRE DRAGON HEADER */
 
 .col-md-9 h1:first-of-type::before {
     content: "";
     display: block;
     width: 100%;
-    aspect-ratio: 3 / 1;
+    aspect-ratio: 3/1;
     margin-bottom: 18px;
-
     background-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-header.png");
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
-
     border: 1px solid #a87b42;
     border-radius: 5px;
-
-    box-shadow:
-        0 0 20px rgba(255,100,0,.25),
-        0 5px 15px rgba(0,0,0,.6);
-
+    box-shadow: 0 0 20px rgba(255,100,0,.25),0 5px 15px rgba(0,0,0,.6);
     animation: dragonFireGlow 4s ease-in-out infinite;
 }
 
 @keyframes dragonFireGlow {
-    0%, 100% {
-        filter: brightness(1);
-    }
-    50% {
-        filter: brightness(1.12);
-    }
+    0%,100% {filter:brightness(1)}
+    50% {filter:brightness(1.12)}
 }
-
-/* DEN TITLE */
 
 .col-md-9 h1:first-of-type {
     text-align: center !important;
     color: #f4ce91 !important;
-    text-shadow:
-        0 0 8px #a64c16,
-        0 0 20px rgba(255,100,0,.5) !important;
+    text-shadow: 0 0 8px #a64c16,0 0 20px rgba(255,100,0,.5) !important;
 }
 
-/* MOBILE */
-
-@media (pointer: coarse), (max-width: 768px) {
-    .col-md-9 h1:first-of-type::before {
-        aspect-ratio: 3 / 1;
-        background-size: contain;
-        animation: none;
-    }
+@media(pointer:coarse),(max-width:768px) {
+    .col-md-9 h1:first-of-type::before {aspect-ratio:3/1;background-size:contain;animation:none}
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .col-md-9 h1:first-of-type::before {
-        animation: none;
-    }
+@media(prefers-reduced-motion:reduce) {
+    .col-md-9 h1:first-of-type::before {animation:none}
 }
-
-/* END V8 */
-
-/* ======================================
-   V9 - DRAGON FIRE ANIMATION
-   ====================================== */
 
 .col-md-9 h1:first-of-type {
     position: relative !important;
     animation: dragonTitleGlow 3s ease-in-out infinite alternate;
 }
 
-/* BANNER FRAME */
-
 .col-md-9 h1:first-of-type::before {
     border-color: #bb8545 !important;
-    box-shadow:
-        0 0 0 2px #21160e,
-        0 0 0 3px #79512d,
-        0 0 22px rgba(255, 95, 0, .22) !important;
+    box-shadow: 0 0 0 2px #21160e,0 0 0 3px #79512d,0 0 22px rgba(255,95,0,.22) !important;
 }
-
-/* FIRE LIGHT AND SPARKS */
 
 .col-md-9 h1:first-of-type::after {
     content: "";
@@ -517,200 +291,82 @@ body {
     top: 0;
     left: 0;
     width: 100%;
-    aspect-ratio: 3 / 1;
+    aspect-ratio: 3/1;
     pointer-events: none;
     border-radius: 5px;
-
-    background-image:
-        radial-gradient(
-            ellipse at 48% 65%,
-            rgba(255, 156, 35, .40),
-            transparent 35%
-        ),
-        radial-gradient(
-            circle,
-            #ffd68a 1px,
-            transparent 2px
-        ),
-        radial-gradient(
-            circle,
-            #ff7b22 1px,
-            transparent 3px
-        );
-
-    background-size:
-        100% 100%,
-        67px 83px,
-        113px 127px;
-
-    background-repeat:
-        no-repeat,
-        repeat,
-        repeat;
-
-    mask-image: radial-gradient(
-        ellipse at 50% 60%,
-        black 5%,
-        transparent 65%
-    );
-
+    background-image: radial-gradient(ellipse at 48% 65%,rgba(255,156,35,.40),transparent 35%),radial-gradient(circle,#ffd68a 1px,transparent 2px),radial-gradient(circle,#ff7b22 1px,transparent 3px);
+    background-size: 100% 100%,67px 83px,113px 127px;
+    background-repeat: no-repeat,repeat,repeat;
+    mask-image: radial-gradient(ellipse at 50% 60%,black 5%,transparent 65%);
     mix-blend-mode: screen;
-
-    animation:
-        dragonFireLight 3s linear infinite;
+    animation: dragonFireLight 3s linear infinite;
 }
-
-/* MOVING FIRE LIGHT */
 
 @keyframes dragonFireLight {
-    0% {
-        background-position:
-            center, 0 0, 0 0;
-        opacity: .35;
-    }
-
-    50% {
-        opacity: .85;
-    }
-
-    100% {
-        background-position:
-            center, 67px -83px, 113px -127px;
-        opacity: .35;
-    }
+    0% {background-position:center,0 0,0 0;opacity:.35}
+    50% {opacity:.85}
+    100% {background-position:center,67px -83px,113px -127px;opacity:.35}
 }
-
-/* ANIMATED GOLD TITLE */
 
 @keyframes dragonTitleGlow {
-    from {
-        text-shadow:
-            0 2px 3px #000,
-            0 0 6px #a64c16;
-    }
-
-    to {
-        text-shadow:
-            0 2px 3px #000,
-            0 0 12px #f99738,
-            0 0 25px #b7470d;
-    }
+    from {text-shadow:0 2px 3px #000,0 0 6px #a64c16}
+    to {text-shadow:0 2px 3px #000,0 0 12px #f99738,0 0 25px #b7470d}
 }
-
-/* HOVER EFFECT */
 
 .col-md-9 h1:first-of-type:hover::before {
-    box-shadow:
-        0 0 25px rgba(255, 110, 0, .50),
-        0 0 40px rgba(255, 70, 0, .15) !important;
+    box-shadow: 0 0 25px rgba(255,110,0,.50),0 0 40px rgba(255,70,0,.15) !important;
 }
 
-/* MOBILE PERFORMANCE */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    .col-md-9 h1:first-of-type::after {
-        animation: none !important;
-        opacity: .45;
-    }
-
-    .col-md-9 h1:first-of-type {
-        animation: none !important;
-    }
+@media(pointer:coarse),(max-width:768px) {
+    .col-md-9 h1:first-of-type::after {animation:none !important;opacity:.45}
+    .col-md-9 h1:first-of-type {animation:none !important}
 }
 
-@media (prefers-reduced-motion: reduce) {
-
+@media(prefers-reduced-motion:reduce) {
     .col-md-9 h1:first-of-type,
     .col-md-9 h1:first-of-type::before,
-    .col-md-9 h1:first-of-type::after {
-        animation: none !important;
-    }
+    .col-md-9 h1:first-of-type::after {animation:none !important}
 }
 
-/* END V9 */
-
-/* V9.1 - MOBILE ANIMATION FIX */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    .col-md-9 h1:first-of-type {
-        animation: dragonTitleGlow 3s ease-in-out infinite alternate !important;
-    }
-
-    .col-md-9 h1:first-of-type::before {
-        animation: dragonFireGlow 4s ease-in-out infinite !important;
-    }
-
+@media(pointer:coarse),(max-width:768px) {
+    .col-md-9 h1:first-of-type {animation:dragonTitleGlow 3s ease-in-out infinite alternate !important}
+    .col-md-9 h1:first-of-type::before {animation:dragonFireGlow 4s ease-in-out infinite !important}
     .col-md-9 h1:first-of-type::after {
         animation: dragonFireLight 3s linear infinite !important;
         opacity: .7;
-        -webkit-mask-image: radial-gradient(
-            ellipse at 50% 60%,
-            black 5%,
-            transparent 65%
-        );
+        -webkit-mask-image: radial-gradient(ellipse at 50% 60%,black 5%,transparent 65%);
     }
-
-    body::after {
-        display: block !important;
-        animation: dragonEmbers 40s linear infinite !important;
-        opacity: .25;
-    }
+    body::after {display:block !important;animation:dragonEmbers 40s linear infinite !important;opacity:.25}
 }
 
-/* V10 - DRAGON LIODEN LOGO */
-
-.navbar-header > a > img {
+.navbar-header>a>img {
     content: url("https://yunussoyturk29.github.io/lioden-css/dragon-logo.png") !important;
-
     object-fit: contain !important;
     border: none !important;
     border-radius: 0 !important;
     box-shadow: none !important;
-
     filter: drop-shadow(0 0 6px rgba(255,100,0,.35));
-
     animation: dragonLogoGlow 4s ease-in-out infinite;
 }
 
 @keyframes dragonLogoGlow {
-    0%, 100% {
-        filter: drop-shadow(0 0 4px rgba(255,100,0,.25));
-    }
-
-    50% {
-        filter: drop-shadow(0 0 10px rgba(255,130,0,.65));
-    }
+    0%,100% {filter:drop-shadow(0 0 4px rgba(255,100,0,.25))}
+    50% {filter:drop-shadow(0 0 10px rgba(255,130,0,.65))}
 }
 
-/* HOVER EFFECT */
-
-.navbar-header > a > img:hover {
-    filter: brightness(1.15)
-        drop-shadow(0 0 12px #c66a25) !important;
+.navbar-header>a>img:hover {
+    filter: brightness(1.15) drop-shadow(0 0 12px #c66a25) !important;
 }
 
-/* MOBILE */
-
-@media (pointer: coarse), (max-width: 768px) {
-    .navbar-header > a > img {
-        object-fit: contain !important;
-        max-width: 100% !important;
-    }
+@media(pointer:coarse),(max-width:768px) {
+    .navbar-header>a>img {object-fit:contain !important;max-width:100% !important}
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .navbar-header > a > img {
-        animation: none !important;
-    }
+@media(prefers-reduced-motion:reduce) {
+    .navbar-header>a>img {animation:none !important}
 }
 
-/* END V10 */
-
-/* V10.1 - LOGO SIZE FIX */
-
-.navbar-header > a > img {
+.navbar-header>a>img {
     width: 200px !important;
     height: auto !important;
     max-width: 200px !important;
@@ -718,294 +374,111 @@ body {
     object-fit: contain !important;
 }
 
-/* MOBILE LOGO SIZE */
-
-@media (pointer: coarse), (max-width: 768px) {
-    .navbar-header > a > img {
-        width: 150px !important;
-        max-width: 150px !important;
-        max-height: 75px !important;
-        height: auto !important;
-    }
+@media(pointer:coarse),(max-width:768px) {
+    .navbar-header>a>img {width:150px !important;max-width:150px !important;max-height:75px !important;height:auto !important}
 }
 
-/* V10.2 - MOBILE DRAGON LOGO */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    .navbar-header > a > img {
-        display: none !important;
-    }
-
+@media(pointer:coarse),(max-width:768px) {
+    .navbar-header>a>img {display:none !important}
     .navbar.navbar-default {
         background-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-logo.png") !important;
-
         background-color: #101215 !important;
         background-size: 210px auto !important;
         background-position: center 8px !important;
         background-repeat: no-repeat !important;
-
         padding-top: 100px !important;
     }
 }
 
-/* END V10.2 */
-
-/* V10.3 - MOBILE HEADER POLISH */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    .navbar.navbar-default {
-        padding-top: 0 !important;
-        min-height: 100px !important;
-        background-size: 220px auto !important;
-        background-position: center 5px !important;
-    }
-
-    .navbar-header {
-        min-height: 100px !important;
-    }
-
-    .navbar-toggle {
-        margin-top: 32px !important;
-        margin-right: 15px !important;
-    }
-
-    .col-md-9 h1:first-of-type {
-        font-size: 24px !important;
-        letter-spacing: 2px !important;
-    }
+@media(pointer:coarse),(max-width:768px) {
+    .navbar.navbar-default {padding-top:0 !important;min-height:100px !important;background-size:220px auto !important;background-position:center 5px !important}
+    .navbar-header {min-height:100px !important}
+    .navbar-toggle {margin-top:32px !important;margin-right:15px !important}
+    .col-md-9 h1:first-of-type {font-size:24px !important;letter-spacing:2px !important}
 }
-
-/* ======================================
-   V11 - DRAGON ARMOR EDITION
-   ====================================== */
-
-/* ROYAL LION FRAME */
 
 #lion_image {
     border: 3px solid #97703e !important;
     border-radius: 6px !important;
-
-    box-shadow:
-        0 0 0 3px #171310,
-        0 0 0 5px #594027,
-        0 0 0 6px #b58a4c,
-        0 0 25px rgba(255,110,0,.20) !important;
-
+    box-shadow: 0 0 0 3px #171310,0 0 0 5px #594027,0 0 0 6px #b58a4c,0 0 25px rgba(255,110,0,.20) !important;
     transition: box-shadow .4s ease;
 }
 
 #lion_image:hover {
-    box-shadow:
-        0 0 0 3px #171310,
-        0 0 0 5px #80522a,
-        0 0 0 6px #e5b76d,
-        0 0 30px rgba(255,110,0,.45) !important;
+    box-shadow: 0 0 0 3px #171310,0 0 0 5px #80522a,0 0 0 6px #e5b76d,0 0 30px rgba(255,110,0,.45) !important;
 }
 
-/* DRAGON ARMOR CAVE BOXES */
-
-.cave-grid,
-.mound-grid {
-    background:
-        repeating-linear-gradient(
-            135deg,
-            rgba(184,138,71,.04) 0px,
-            rgba(184,138,71,.04) 2px,
-            transparent 2px,
-            transparent 8px
-        ),
-        linear-gradient(
-            145deg,
-            #292521,
-            #101214,
-            #211810
-        ) !important;
-
+.cave-grid,.mound-grid {
+    background: repeating-linear-gradient(135deg,rgba(184,138,71,.04) 0px,rgba(184,138,71,.04) 2px,transparent 2px,transparent 8px),linear-gradient(145deg,#292521,#101214,#211810) !important;
     border: 1px solid #a17b47 !important;
     border-radius: 5px !important;
-
-    box-shadow:
-        inset 0 0 0 2px #171310,
-        inset 0 0 0 3px #594027,
-        0 5px 12px rgba(0,0,0,.5) !important;
-
-    transition: box-shadow .3s,
-                border-color .3s;
+    box-shadow: inset 0 0 0 2px #171310,inset 0 0 0 3px #594027,0 5px 12px rgba(0,0,0,.5) !important;
+    transition: box-shadow .3s,border-color .3s;
 }
 
-.cave-grid:hover,
-.mound-grid:hover {
+.cave-grid:hover,.mound-grid:hover {
     border-color: #f1bb6b !important;
-
-    box-shadow:
-        inset 0 0 12px rgba(255,110,0,.15),
-        0 0 18px rgba(255,110,0,.30) !important;
+    box-shadow: inset 0 0 12px rgba(255,110,0,.15),0 0 18px rgba(255,110,0,.30) !important;
 }
 
-/* ROYAL PANEL HEADERS */
-
-.table .top,
-.panel-heading {
-    background: linear-gradient(
-        110deg,
-        #121214,
-        #49311c,
-        #241b13,
-        #121214
-    ) !important;
-
+.table .top,.panel-heading {
+    background: linear-gradient(110deg,#121214,#49311c,#241b13,#121214) !important;
     border-top: 1px solid #a98049 !important;
     border-bottom: 1px solid #a98049 !important;
-
     color: #f2d29b !important;
     text-shadow: 0 2px 4px #000 !important;
 }
 
-/* DECORATIVE GOLD CORNERS */
+.sidebar .panel,.cave-grid,.mound-grid {position:relative}
 
-.sidebar .panel,
-.cave-grid,
-.mound-grid {
-    position: relative;
-}
-
-.sidebar .panel::after,
-.cave-grid::after,
-.mound-grid::after {
+.sidebar .panel::after,.cave-grid::after,.mound-grid::after {
     content: "";
     position: absolute;
     inset: 4px;
     pointer-events: none;
-
-    background:
-        linear-gradient(#c69b5d,#c69b5d) top left,
-        linear-gradient(#c69b5d,#c69b5d) top left,
-        linear-gradient(#c69b5d,#c69b5d) bottom right,
-        linear-gradient(#c69b5d,#c69b5d) bottom right;
-
-    background-size:
-        14px 1px,
-        1px 14px,
-        14px 1px,
-        1px 14px;
-
+    background: linear-gradient(#c69b5d,#c69b5d) top left,linear-gradient(#c69b5d,#c69b5d) top left,linear-gradient(#c69b5d,#c69b5d) bottom right,linear-gradient(#c69b5d,#c69b5d) bottom right;
+    background-size: 14px 1px,1px 14px,14px 1px,1px 14px;
     background-repeat: no-repeat;
 }
 
-/* PRIDE TABLES */
-
-#pride.table .left,
-#pride.table .right,
-#pride.table .right_odd,
-#pride.table .right_cub {
+#pride.table .left,#pride.table .right,#pride.table .right_odd,#pride.table .right_cub {
     background: rgba(17,19,22,.88) !important;
     border-color: #60482b !important;
 }
 
-/* MOBILE OPTIMIZATION */
-
-@media (pointer: coarse), (max-width: 768px) {
-
+@media(pointer:coarse),(max-width:768px) {
     #lion_image {
         border-width: 2px !important;
-
-        box-shadow:
-            0 0 0 2px #171310,
-            0 0 0 3px #97703e,
-            0 0 10px rgba(255,110,0,.15) !important;
+        box-shadow: 0 0 0 2px #171310,0 0 0 3px #97703e,0 0 10px rgba(255,110,0,.15) !important;
     }
-
-    .cave-grid,
-    .mound-grid {
-        transition: none !important;
-    }
+    .cave-grid,.mound-grid {transition:none !important}
 }
 
-/* END V11 */
-
-/* V11.1 - CAVE FRAME FIX */
-
-body .container.main div.cave-grid,
-body .container.main div.mound-grid {
+body .container.main div.cave-grid,body .container.main div.mound-grid {
     background: #151719 !important;
     border: 2px solid #a17b47 !important;
     border-radius: 5px !important;
-
-    box-shadow:
-        0 0 0 2px #211810,
-        0 0 0 3px #6e4c29,
-        0 4px 12px #000 !important;
-
+    box-shadow: 0 0 0 2px #211810,0 0 0 3px #6e4c29,0 4px 12px #000 !important;
     color: #f2d29b !important;
 }
 
-.cave-grid img,
-.mound-grid img {
-    border-radius: 2px !important;
-    box-shadow: none !important;
-}
+.cave-grid img,.mound-grid img {border-radius:2px !important;box-shadow:none !important}
+.cave-grid:hover,.mound-grid:hover {box-shadow:0 0 18px #a65b28 !important}
 
-.cave-grid:hover,
-.mound-grid:hover {
-    box-shadow: 0 0 18px #a65b28 !important;
-}
-
-/* V12 - DRAGON KINGDOM */
-
-/* UNSORTED */
-
-.cave-grid img[src$="unsortedlionsbanner.png"] {
-    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-unsorted.jpg") !important;
-}
-
-/* NESTING */
-
-.cave-grid img[src$="nestingbanner.png"] {
-    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-nesting.jpg") !important;
-}
-
-/* PRIDE OVERVIEW */
-
-.cave-grid img[src$="overviewbanner.png"],
-.cave-grid img[src$="prideoverviewbanner.png"] {
-    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-pride.jpg") !important;
-}
-
-/* ACTIVE CAVES */
-
-.cave-grid img[src$="cavedefault.jpg"] {
-    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-cave.jpg") !important;
-}
-
-/* EMPTY CAVE SLOTS */
-
-.cave-grid img[src$="caveunused.jpg"] {
-    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-empty-cave.jpg") !important;
-}
-
-/* BEETLE MOUNDS */
-
-.mound-grid img[src$="beetleunsorted.png"],
-.mound-grid img[src$="beetlemound.png"] {
-    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-mound.jpg") !important;
-}
-
-/* CREATE MOUND */
-
-.mound-grid img[src$="addbeetlemound.png"] {
-    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-empty-mound.jpg") !important;
-}
-
-/* RESPONSIVE CAVE IMAGES */
+.cave-grid img[src$="unsortedlionsbanner.png"] {content:url("https://yunussoyturk29.github.io/lioden-css/dragon-unsorted.jpg") !important}
+.cave-grid img[src$="nestingbanner.png"] {content:url("https://yunussoyturk29.github.io/lioden-css/dragon-nesting.jpg") !important}
+.cave-grid img[src$="overviewbanner.png"],.cave-grid img[src$="prideoverviewbanner.png"] {content:url("https://yunussoyturk29.github.io/lioden-css/dragon-pride.jpg") !important}
+.cave-grid img[src$="cavedefault.jpg"] {content:url("https://yunussoyturk29.github.io/lioden-css/dragon-cave.jpg") !important}
+.cave-grid img[src$="caveunused.jpg"] {content:url("https://yunussoyturk29.github.io/lioden-css/dragon-empty-cave.jpg") !important}
+.mound-grid img[src$="beetleunsorted.png"],.mound-grid img[src$="beetlemound.png"] {content:url("https://yunussoyturk29.github.io/lioden-css/dragon-mound.jpg") !important}
+.mound-grid img[src$="addbeetlemound.png"] {content:url("https://yunussoyturk29.github.io/lioden-css/dragon-empty-mound.jpg") !important}
 
 body .container.main .cave-grid img {
     display: block !important;
     width: 100% !important;
     max-width: 100% !important;
     height: auto !important;
-    aspect-ratio: 2 / 1;
+    aspect-ratio: 2/1;
     object-fit: cover !important;
     border: 0 !important;
     border-radius: 2px !important;
@@ -1013,23 +486,17 @@ body .container.main .cave-grid img {
     filter: none !important;
 }
 
-/* TOP THREE CAVE BANNERS */
-
 body .container.main .cave-grid img[src$="unsortedlionsbanner.png"],
 body .container.main .cave-grid img[src$="nestingbanner.png"],
 body .container.main .cave-grid img[src$="overviewbanner.png"],
-body .container.main .cave-grid img[src$="prideoverviewbanner.png"] {
-    aspect-ratio: 3 / 1;
-}
-
-/* RESPONSIVE MOUND IMAGES */
+body .container.main .cave-grid img[src$="prideoverviewbanner.png"] {aspect-ratio:3/1}
 
 body .container.main .mound-grid img {
     display: block !important;
     width: 100% !important;
     max-width: 130px !important;
     height: auto !important;
-    aspect-ratio: 13 / 8;
+    aspect-ratio: 13/8;
     object-fit: cover !important;
     margin: 4px auto !important;
     border: 0 !important;
@@ -1038,127 +505,40 @@ body .container.main .mound-grid img {
     filter: none !important;
 }
 
-/* END V12 */
-
-/* ======================================
-   V13 - DRAGON ROYAL INTERFACE
-   ====================================== */
-
-/* ROYAL SIDEBAR PANELS */
-
 body .sidebar .panel {
-    background:
-        repeating-linear-gradient(
-            135deg,
-            rgba(255,255,255,.015) 0px,
-            rgba(255,255,255,.015) 1px,
-            transparent 1px,
-            transparent 6px
-        ),
-        linear-gradient(
-            145deg,
-            #25221e,
-            #101214
-        ) !important;
-
+    background: repeating-linear-gradient(135deg,rgba(255,255,255,.015) 0px,rgba(255,255,255,.015) 1px,transparent 1px,transparent 6px),linear-gradient(145deg,#25221e,#101214) !important;
     border: 1px solid #a17b47 !important;
-
-    box-shadow:
-        inset 0 0 0 2px #151310,
-        inset 0 0 0 3px #513b25,
-        0 4px 12px rgba(0,0,0,.4) !important;
-
+    box-shadow: inset 0 0 0 2px #151310,inset 0 0 0 3px #513b25,0 4px 12px rgba(0,0,0,.4) !important;
     border-radius: 4px !important;
 }
-
-/* SIDEBAR HEADINGS */
 
 .sidebar h3 {
     padding: 8px 0 !important;
     border-bottom: 1px solid #92693c !important;
-
-    text-shadow:
-        0 2px 3px #000,
-        0 0 8px #9b531f !important;
+    text-shadow: 0 2px 3px #000,0 0 8px #9b531f !important;
 }
-
-/* METALLIC STATUS BARS */
 
 body .sidebar .progress {
     background: #211e1b !important;
     height: 19px !important;
     border: 1px solid #9a743f !important;
     border-radius: 3px !important;
-
-    box-shadow:
-        inset 0 2px 5px #000 !important;
-
+    box-shadow: inset 0 2px 5px #000 !important;
     margin-bottom: 7px !important;
 }
 
 body .sidebar .progress-bar {
-    background:
-        repeating-linear-gradient(
-            120deg,
-            transparent 0px,
-            transparent 8px,
-            rgba(0,0,0,.12) 8px,
-            rgba(0,0,0,.12) 10px
-        ),
-        linear-gradient(
-            180deg,
-            #e7b965,
-            #95602d
-        ) !important;
-
-    box-shadow:
-        inset 0 1px 2px #ffffff44 !important;
+    background: repeating-linear-gradient(120deg,transparent 0px,transparent 8px,rgba(0,0,0,.12) 8px,rgba(0,0,0,.12) 10px),linear-gradient(180deg,#e7b965,#95602d) !important;
+    box-shadow: inset 0 1px 2px #ffffff44 !important;
 }
 
-/* RED - DANGER */
-
-body .sidebar .progress-bar-danger {
-    background: linear-gradient(
-        180deg,
-        #ce7651,
-        #722b23
-    ) !important;
-}
-
-/* GREEN - SUCCESS */
-
-body .sidebar .progress-bar-success {
-    background: linear-gradient(
-        180deg,
-        #9ca96b,
-        #42562e
-    ) !important;
-}
-
-/* BLUE - INFORMATION */
-
-body .sidebar .progress-bar-info {
-    background: linear-gradient(
-        180deg,
-        #82b3c2,
-        #345663
-    ) !important;
-}
-
-body .sidebar .progress div {
-    color: #fff4db !important;
-    text-shadow: 0 1px 3px #000 !important;
-}
-
-/* ROYAL INFORMATION TABLES */
+body .sidebar .progress-bar-danger {background:linear-gradient(180deg,#ce7651,#722b23) !important}
+body .sidebar .progress-bar-success {background:linear-gradient(180deg,#9ca96b,#42562e) !important}
+body .sidebar .progress-bar-info {background:linear-gradient(180deg,#82b3c2,#345663) !important}
+body .sidebar .progress div {color:#fff4db !important;text-shadow:0 1px 3px #000 !important}
 
 body .container.main .inner-table .left {
-    background: linear-gradient(
-        110deg,
-        #30251a,
-        #211b16
-    ) !important;
-
+    background: linear-gradient(110deg,#30251a,#211b16) !important;
     color: #ebc78c !important;
     border-color: #725333 !important;
 }
@@ -1168,292 +548,118 @@ body .container.main .inner-table .right {
     border-color: #53432d !important;
 }
 
-/* ROYAL TABLE HEADINGS */
-
-body .container.main .table .top,
-body .container.main .table th {
-
-    background: linear-gradient(
-        90deg,
-        #171412,
-        #53371f,
-        #2a2017,
-        #171412
-    ) !important;
-
+body .container.main .table .top,body .container.main .table th {
+    background: linear-gradient(90deg,#171412,#53371f,#2a2017,#171412) !important;
     border-bottom: 1px solid #ba9057 !important;
     color: #f4d39b !important;
 }
 
-/* DRAGON CAVE HOVER */
+body .container.main .cave-grid img,body .container.main .mound-grid img {transition:filter .35s ease !important}
 
-body .container.main .cave-grid img,
-body .container.main .mound-grid img {
-    transition: filter .35s ease !important;
+body .container.main .cave-grid:hover img,body .container.main .mound-grid:hover img {
+    filter: brightness(1.20) saturate(1.15) !important;
 }
 
-body .container.main .cave-grid:hover img,
-body .container.main .mound-grid:hover img {
-    filter:
-        brightness(1.20)
-        saturate(1.15) !important;
-}
-
-body .container.main div.cave-grid:hover,
-body .container.main div.mound-grid:hover {
+body .container.main div.cave-grid:hover,body .container.main div.mound-grid:hover {
     border-color: #ffce87 !important;
-
-    box-shadow:
-        0 0 0 2px #372218,
-        0 0 18px rgba(255,111,25,.45) !important;
+    box-shadow: 0 0 0 2px #372218,0 0 18px rgba(255,111,25,.45) !important;
 }
 
-/* NAVIGATION FIRE EFFECT */
+.navbar-nav>li>a {transition:box-shadow .3s,color .3s !important}
 
-.navbar-nav > li > a {
-    transition: box-shadow .3s,
-                color .3s !important;
-}
-
-.navbar-nav > li > a:hover {
-    box-shadow:
-        inset 0 -3px 0 #d58a3d,
-        inset 0 -12px 18px -12px #ff7800 !important;
-
+.navbar-nav>li>a:hover {
+    box-shadow: inset 0 -3px 0 #d58a3d,inset 0 -12px 18px -12px #ff7800 !important;
     color: #ffe2aa !important;
 }
-
-/* GOLDEN SEPARATORS */
 
 .col-md-9 hr {
     border: 0 !important;
     height: 1px !important;
-
-    background: linear-gradient(
-        90deg,
-        transparent,
-        #a47a43,
-        #e5be7d,
-        #a47a43,
-        transparent
-    ) !important;
+    background: linear-gradient(90deg,transparent,#a47a43,#e5be7d,#a47a43,transparent) !important;
 }
 
-/* MOBILE OPTIMIZATION */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    body .sidebar .progress {
-        height: 18px !important;
-    }
-
-    body .container.main .cave-grid img,
-    body .container.main .mound-grid img {
-        transition: none !important;
-    }
+@media(pointer:coarse),(max-width:768px) {
+    body .sidebar .progress {height:18px !important}
+    body .container.main .cave-grid img,body .container.main .mound-grid img {transition:none !important}
 }
 
-@media (prefers-reduced-motion: reduce) {
-    body .container.main .cave-grid img,
-    body .container.main .mound-grid img,
-    .navbar-nav > li > a {
-        transition: none !important;
-    }
+@media(prefers-reduced-motion:reduce) {
+    body .container.main .cave-grid img,body .container.main .mound-grid img,.navbar-nav>li>a {transition:none !important}
 }
-
-/* END V13 */
-
-/* ======================================
-   V15 - DRAGON THRONE
-   ====================================== */
-
-/* ROYAL THRONE ROOM */
 
 body .container.main table.table:has(#lion_image) {
-    background:
-        linear-gradient(
-            90deg,
-            rgba(10,10,12,.20),
-            rgba(10,10,12,.15)
-        ),
-        url("https://yunussoyturk29.github.io/lioden-css/dragon-throne.png")
-        center center / cover no-repeat !important;
-
+    background: linear-gradient(90deg,rgba(10,10,12,.20),rgba(10,10,12,.15)),url("https://yunussoyturk29.github.io/lioden-css/dragon-throne.png") center center / cover no-repeat !important;
     border: 2px solid #bc8e49 !important;
     border-radius: 6px !important;
-
-    box-shadow:
-        0 0 0 3px #171310,
-        0 0 0 4px #795329,
-        0 0 25px rgba(255,100,0,.30) !important;
+    box-shadow: 0 0 0 3px #171310,0 0 0 4px #795329,0 0 25px rgba(255,100,0,.30) !important;
 }
-
-/* TRANSPARENT ROYAL TABLE */
 
 body .container.main table.table:has(#lion_image) td {
     background: rgba(10,10,12,.35) !important;
     border-color: rgba(195,145,76,.40) !important;
 }
 
-/* KING NAME */
-
 body .container.main table.table:has(#lion_image) .top {
-    background: linear-gradient(
-        90deg,
-        #21150e,
-        #64401f,
-        #21150e
-    ) !important;
-
+    background: linear-gradient(90deg,#21150e,#64401f,#21150e) !important;
     color: #f5d49d !important;
     font-size: 21px !important;
     letter-spacing: 2px !important;
     padding: 14px !important;
-
-    text-shadow:
-        0 2px 3px #000,
-        0 0 10px #be681f !important;
-
+    text-shadow: 0 2px 3px #000,0 0 10px #be681f !important;
     border-bottom: 2px solid #c59b58 !important;
 }
-
-/* ROYAL PORTRAIT FRAME */
 
 #lion_image {
     border: 3px solid #c39a58 !important;
     border-radius: 4px !important;
-
-    box-shadow:
-        0 0 0 3px #21170e,
-        0 0 0 5px #936331,
-        0 0 0 6px #e3b873,
-        0 0 25px rgba(255,120,0,.35) !important;
+    box-shadow: 0 0 0 3px #21170e,0 0 0 5px #936331,0 0 0 6px #e3b873,0 0 25px rgba(255,120,0,.35) !important;
 }
-
-/* KING STATISTICS */
 
 body .container.main table.table:has(#lion_image) .left,
 body .container.main table.table:has(#lion_image) .right {
-
     background: rgba(12,13,15,.72) !important;
-
     color: #f4d5a2 !important;
-
     text-shadow: 0 1px 3px #000 !important;
 }
 
-/* KEEP LION IMAGE LAYERS CLEAN */
+#lion_image img {box-shadow:none !important;border:0 !important;border-radius:0 !important}
 
-#lion_image img {
-    box-shadow: none !important;
-    border: 0 !important;
-    border-radius: 0 !important;
+@media(pointer:coarse),(max-width:768px) {
+    body .container.main table.table:has(#lion_image) {background-position:70% center !important;background-size:cover !important}
+    body .container.main table.table:has(#lion_image) .top {font-size:17px !important;letter-spacing:1px !important;padding:10px !important}
+    #lion_image {border-width:2px !important;box-shadow:0 0 0 2px #21170e,0 0 0 3px #c39a58,0 0 12px #a64c1644 !important}
 }
-
-/* MOBILE THRONE */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    body .container.main table.table:has(#lion_image) {
-        background-position: 70% center !important;
-        background-size: cover !important;
-    }
-
-    body .container.main table.table:has(#lion_image) .top {
-        font-size: 17px !important;
-        letter-spacing: 1px !important;
-        padding: 10px !important;
-    }
-
-    #lion_image {
-        border-width: 2px !important;
-        box-shadow:
-            0 0 0 2px #21170e,
-            0 0 0 3px #c39a58,
-            0 0 12px #a64c1644 !important;
-    }
-}
-
-/* END V15 */
-
-
-/* V15.1 - THRONE TRANSPARENCY */
 
 body .container.main table.table:has(#lion_image) {
-    background:
-        url("https://yunussoyturk29.github.io/lioden-css/dragon-throne.png")
-        center center / cover no-repeat !important;
+    background: url("https://yunussoyturk29.github.io/lioden-css/dragon-throne.png") center center / cover no-repeat !important;
 }
 
 body .container.main table.table:has(#lion_image) td,
 body .container.main table.table:has(#lion_image) .left,
 body .container.main table.table:has(#lion_image) .right {
-    background: rgba(10, 10, 12, 0.25) !important;
-
-    text-shadow:
-        0 1px 3px #000,
-        0 0 5px #000 !important;
+    background: rgba(10,10,12,.25) !important;
+    text-shadow: 0 1px 3px #000,0 0 5px #000 !important;
 }
 
-body .container.main table.table:has(#lion_image) .top {
-    background: rgba(30, 20, 12, 0.55) !important;
-}
-/* V15.3 - THRONE POSITION FIX */
+body .container.main table.table:has(#lion_image) .top {background:rgba(30,20,12,.55) !important}
+body .container.main table.table:has(#lion_image) {background-position:42% center !important}
 
-body .container.main table.table:has(#lion_image) {
-    background-position: 42% center !important;
+@media(min-width:769px) and (pointer:fine) {
+    body .container.main table.table:has(#lion_image) {background-size:200% auto !important;background-position:100% center !important}
 }
 
-/* V15.4 - THRONE CENTER FIX */
-
-@media (min-width: 769px) and (pointer: fine) {
-
-    body .container.main table.table:has(#lion_image) {
-        background-size: 200% auto !important;
-        background-position: 100% center !important;
-    }
-
+@media(min-width:769px) and (pointer:fine) {
+    body .container.main table.table:has(#lion_image) {background-size:150% auto !important;background-position:100% center !important}
 }
 
-
-/* V15.10 - THRONE PC & MOBILE */
-
-/* BILGISAYAR */
-
-@media (min-width: 769px) and (pointer: fine) {
-
-    body .container.main table.table:has(#lion_image) {
-        background-size: 150% auto !important;
-        background-position: 100% center !important;
-    }
-
+@media(pointer:coarse),(max-width:768px) {
+    body .container.main table.table:has(#lion_image) {background-size:cover !important;background-position:85% center !important}
 }
 
-/* TELEFON */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    body .container.main table.table:has(#lion_image) {
-        background-size: cover !important;
-        background-position: 85% center !important;
-    }
-
-}
-
-/* ======================================
-   V15.11 - TRANSPARENT DRAGON INTERFACE
-   ====================================== */
-
-/* MAIN BACKGROUND TRANSPARENCY */
-
-body .container.main .col-md-9 {
-    background: rgba(10, 13, 16, .40) !important;
-}
-
-/* COMMENT BOX */
+body .container.main .col-md-9 {background:rgba(10,13,16,.40) !important}
 
 body #commentBox {
-    background: rgba(10, 13, 16, .25) !important;
+    background: rgba(10,13,16,.25) !important;
     border: 1px solid #a17b47 !important;
     border-radius: 5px !important;
     box-shadow: none !important;
@@ -1468,19 +674,9 @@ body #commentBox .comment:nth-child(even) {
     text-shadow: 0 1px 4px #000 !important;
 }
 
-body #commentBox .comment:hover {
-    background: rgba(180,120,50,.10) !important;
-}
-
-#makeComment {
-    background: transparent !important;
-}
-
-#comment {
-    background: rgba(10,13,16,.35) !important;
-}
-
-/* TRANSPARENT PLAYER PROFILE */
+body #commentBox .comment:hover {background:rgba(180,120,50,.10) !important}
+#makeComment {background:transparent !important}
+#comment {background:rgba(10,13,16,.35) !important}
 
 body table#player {
     background: rgba(10,13,16,.25) !important;
@@ -1488,13 +684,7 @@ body table#player {
     border-radius: 5px !important;
 }
 
-body #player tbody,
-body #player tr,
-body #player td,
-body #player .inner-table,
-body #player .left,
-body #player .right,
-body #player .right_odd {
+body #player tbody,body #player tr,body #player td,body #player .inner-table,body #player .left,body #player .right,body #player .right_odd {
     background: transparent !important;
     text-shadow: 0 1px 4px #000 !important;
 }
@@ -1504,11 +694,7 @@ body #player .top {
     border-bottom: 1px solid #a17b47 !important;
 }
 
-/* LIVE CHAT BOX */
-
-#fra_chatContainer,
-#chatMessageContainer,
-#chatMessageList {
+#fra_chatContainer,#chatMessageContainer,#chatMessageList {
     background: rgba(10,13,16,.15) !important;
     border-color: #a17b47 !important;
 }
@@ -1516,777 +702,297 @@ body #player .top {
 body #chatMessageList .s-chat-message,
 body #chatMessageList .s-chat-message:nth-child(odd),
 body #chatMessageList .s-chat-message:nth-child(even),
-body .chat_light,
-body .chat_dark {
+body .chat_light,body .chat_dark {
     background: rgba(10,13,16,.20) !important;
     color: #f2e1c5 !important;
     border-bottom: 1px solid rgba(161,123,71,.20) !important;
     text-shadow: 0 1px 3px #000 !important;
 }
 
-body #chatMessageList .s-chat-message__pinned {
-    background-color: rgba(95,55,20,.55) !important;
+body #chatMessageList .s-chat-message__pinned {background-color:rgba(95,55,20,.55) !important}
+.s-chat-message_timestamp {color:#c9af89 !important}
+
+@media(pointer:coarse),(max-width:768px) {
+    body .container.main .col-md-9 {background:rgba(10,13,16,.45) !important}
+    body #commentBox,body table#player {background:rgba(10,13,16,.30) !important}
 }
 
-.s-chat-message_timestamp {
-    color: #c9af89 !important;
+#fraOrganizationBlock,body .container.main div.cave-grid,body .container.main div.mound-grid {
+    --silver-stars: radial-gradient(circle,#ffffff .7px,rgba(220,225,235,.45) 1.5px,transparent 3px),radial-gradient(circle,#d5d5d5 1px,transparent 2.5px),radial-gradient(circle,#ffffff .5px,rgba(255,255,255,.25) 2px,transparent 4px);
 }
 
-/* MOBILE TRANSPARENCY */
+body .container.main div.cave-grid,body .container.main div.mound-grid {background:#050607 !important}
 
-@media (pointer: coarse), (max-width: 768px) {
-
-    body .container.main .col-md-9 {
-        background: rgba(10,13,16,.45) !important;
-    }
-
-    body #commentBox,
-    body table#player {
-        background: rgba(10,13,16,.30) !important;
-    }
-}
-
-/* END V15.11 */
-
-
-
-/* ======================================
-   V16.1 - SILVER STARDUST
-   ====================================== */
-
-/* BEYAZ VE GUMUS PIRILTILAR */
-
-#fraOrganizationBlock,
-body .container.main div.cave-grid,
-body .container.main div.mound-grid {
-
-    --silver-stars:
-        radial-gradient(
-            circle,
-            #ffffff 0.7px,
-            rgba(220,225,235,.45) 1.5px,
-            transparent 3px
-        ),
-        radial-gradient(
-            circle,
-            #d5d5d5 1px,
-            transparent 2.5px
-        ),
-        radial-gradient(
-            circle,
-            #ffffff 0.5px,
-            rgba(255,255,255,.25) 2px,
-            transparent 4px
-        );
-
-}
-
-/* MAGARA KUTULARININ SIYAH ZEMINI */
-
-body .container.main div.cave-grid,
-body .container.main div.mound-grid {
-    background: #050607 !important;
-}
-
-/* KUTULARIN ICINDEKI PIRILTILAR */
-
-body .container.main div.cave-grid::before,
-body .container.main div.mound-grid::before {
-
+body .container.main div.cave-grid::before,body .container.main div.mound-grid::before {
     background-image: var(--silver-stars) !important;
-
-    background-size:
-        29px 43px,
-        53px 71px,
-        89px 113px !important;
-
+    background-size: 29px 43px,53px 71px,89px 113px !important;
     opacity: .85;
-
-    animation:
-        silverStarRise 8s linear infinite,
-        silverStarGlow 3s ease-in-out infinite !important;
+    animation: silverStarRise 8s linear infinite,silverStarGlow 3s ease-in-out infinite !important;
 }
-
-/* KOMPLE MAGARA BOLUMU */
 
 body #fraOrganizationBlock {
-
     position: relative !important;
     display: flow-root !important;
     isolation: isolate;
-
     background-color: rgba(0,0,0,.30) !important;
-
     border-radius: 6px !important;
 }
 
-/* TUM BOLUMUN HAREKETLI ARKA PLANI */
-
 body #fraOrganizationBlock::before {
-
     content: "";
     position: absolute;
     inset: 0;
     z-index: -1;
     pointer-events: none;
-
     background-image: var(--silver-stars);
-
-    background-size:
-        37px 53px,
-        67px 89px,
-        109px 137px;
-
+    background-size: 37px 53px,67px 89px,109px 137px;
     background-repeat: repeat;
-
     opacity: .85;
-
-    animation:
-        silverStarRise 12s linear infinite,
-        silverStarGlow 4s ease-in-out infinite;
+    animation: silverStarRise 12s linear infinite,silverStarGlow 4s ease-in-out infinite;
 }
 
-/* ALT BOLUMLER SAYDAM KALSIN */
-
-#fraCaveList,
-#fraMoundList {
-    background: transparent !important;
-}
-
-/* YUKARI DOGRU HAREKET */
+#fraCaveList,#fraMoundList {background:transparent !important}
 
 @keyframes silverStarRise {
-
-    from {
-        background-position:
-            0 0,
-            20px 0,
-            50px 0;
-    }
-
-    to {
-        background-position:
-            29px -215px,
-            73px -355px,
-            139px -565px;
-    }
+    from {background-position:0 0,20px 0,50px 0}
+    to {background-position:29px -215px,73px -355px,139px -565px}
 }
-
-/* YANIP SONEN BEYAZ ISIKLAR */
 
 @keyframes silverStarGlow {
-
-    0%, 100% {
-        opacity: .35;
-    }
-
-    50% {
-        opacity: 1;
-    }
+    0%,100% {opacity:.35}
+    50% {opacity:1}
 }
 
-/* FARE ILE UZERINE GELINCE */
+body .container.main div.cave-grid:hover::before,body .container.main div.mound-grid:hover::before {filter:brightness(1.5)}
 
-body .container.main div.cave-grid:hover::before,
-body .container.main div.mound-grid:hover::before {
-    filter: brightness(1.5);
+@media(pointer:coarse),(max-width:768px) {
+    body #fraOrganizationBlock::before {animation-duration:16s,5s}
+    body .container.main div.cave-grid::before,body .container.main div.mound-grid::before {animation-duration:12s,4s !important}
 }
 
-/* TELEFON UYUMLULUGU */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    body #fraOrganizationBlock::before {
-        animation-duration: 16s, 5s;
-    }
-
-    body .container.main div.cave-grid::before,
-    body .container.main div.mound-grid::before {
-        animation-duration: 12s, 4s !important;
-    }
+@media(prefers-reduced-motion:reduce) {
+    body #fraOrganizationBlock::before,body .container.main div.cave-grid::before,body .container.main div.mound-grid::before {animation:none !important;opacity:.6}
 }
 
-/* HAREKET AZALTMA AYARI */
-
-@media (prefers-reduced-motion: reduce) {
-
-    body #fraOrganizationBlock::before,
-    body .container.main div.cave-grid::before,
-    body .container.main div.mound-grid::before {
-        animation: none !important;
-        opacity: .6;
-    }
+#fraOrganizationBlock,body .container.main div.cave-grid,body .container.main div.mound-grid {
+    --gold-stars: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='126' height='96' viewBox='0 0 126 96'%3E%3Cpath fill='%23ffd54f' d='M18 4 Q19 11 26 12 Q19 13 18 20 Q17 13 10 12 Q17 11 18 4Z'/%3E%3Cpath fill='%23ffca28' d='M84 46 Q85 51 90 52 Q85 53 84 58 Q83 53 78 52 Q83 51 84 46Z'/%3E%3Cpath fill='%23fff59d' opacity='.75' d='M42 74 L43 78 L47 79 L43 80 L42 84 L41 80 L37 79 L41 78Z'/%3E%3C/svg%3E");
 }
 
-/* END V16.1 */
-
-/* ======================================
-   V16.2 - ENCHANTED SILVER STARS
-   ====================================== */
-
-#fraOrganizationBlock,
-body .container.main div.cave-grid,
-body .container.main div.mound-grid {
-
-    --gold-stars:
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='126' height='96' viewBox='0 0 126 96'%3E%3Cpath fill='%23ffd54f' d='M18 4 Q19 11 26 12 Q19 13 18 20 Q17 13 10 12 Q17 11 18 4Z'/%3E%3Cpath fill='%23ffca28' d='M84 46 Q85 51 90 52 Q85 53 84 58 Q83 53 78 52 Q83 51 84 46Z'/%3E%3Cpath fill='%23fff59d' opacity='.75' d='M42 74 L43 78 L47 79 L43 80 L42 84 L41 80 L37 79 L41 78Z'/%3E%3C/svg%3E");
-
+body .container.main div.cave-grid::before,body .container.main div.mound-grid::before {
+    background-image: var(--gold-stars),var(--gold-stars) !important;
+    background-size: 126px 96px,189px 144px !important;
+    filter: drop-shadow(0 0 3px #ffd54f) drop-shadow(0 0 6px #ffb300);
+    animation: enchantedStarDrift 14s linear infinite,enchantedStarGlow 3s ease-in-out infinite !important;
 }
-
-/* STARS INSIDE CAVE BOXES */
-
-body .container.main div.cave-grid::before,
-body .container.main div.mound-grid::before {
-
-    background-image:
-        var(--gold-stars),
-        var(--gold-stars) !important;
-
-    background-size:
-        126px 96px,
-        189px 144px !important;
-
-    filter:
-        drop-shadow(0 0 3px #ffd54f)
-        drop-shadow(0 0 6px #ffb300);
-
-    animation:
-        enchantedStarDrift 14s linear infinite,
-        enchantedStarGlow 3s ease-in-out infinite !important;
-}
-
-/* STARS ACROSS THE ENTIRE CAVE AREA */
 
 body #fraOrganizationBlock::before {
-
-    background-image:
-        var(--gold-stars),
-        var(--gold-stars) !important;
-
-    background-size:
-        126px 96px,
-        189px 144px !important;
-
-    filter:
-        drop-shadow(0 0 3px #ffd54f)
-        drop-shadow(0 0 6px #ffb300);
-
-    animation:
-        enchantedStarDrift 18s linear infinite,
-        enchantedStarGlow 4s ease-in-out infinite !important;
+    background-image: var(--gold-stars),var(--gold-stars) !important;
+    background-size: 126px 96px,189px 144px !important;
+    filter: drop-shadow(0 0 3px #ffd54f) drop-shadow(0 0 6px #ffb300);
+    animation: enchantedStarDrift 18s linear infinite,enchantedStarGlow 4s ease-in-out infinite !important;
 }
-
-/* FLOATING STAR MOVEMENT */
 
 @keyframes enchantedStarDrift {
-
-    from {
-        background-position:
-            0 0,
-            35px 50px;
-    }
-
-    to {
-        background-position:
-            126px -192px,
-            224px -94px;
-    }
-
+    from {background-position:0 0,35px 50px}
+    to {background-position:126px -192px,224px -94px}
 }
-
-/* TWINKLING STARS */
 
 @keyframes enchantedStarGlow {
-
-    0%, 100% {
-        opacity: .25;
-    }
-
-    50% {
-        opacity: .95;
-    }
-
+    0%,100% {opacity:.25}
+    50% {opacity:.95}
 }
 
-/* MOBILE SUPPORT */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    body #fraOrganizationBlock::before,
-    body .container.main div.cave-grid::before,
-    body .container.main div.mound-grid::before {
-
-        animation-duration:
-            20s, 4s !important;
-
-        filter:
-            drop-shadow(0 0 2px #ffd54f);
+@media(pointer:coarse),(max-width:768px) {
+    body #fraOrganizationBlock::before,body .container.main div.cave-grid::before,body .container.main div.mound-grid::before {
+        animation-duration:20s,4s !important;
+        filter:drop-shadow(0 0 2px #ffd54f);
     }
-
 }
 
-/* REDUCED MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-
-    body #fraOrganizationBlock::before,
-    body .container.main div.cave-grid::before,
-    body .container.main div.mound-grid::before {
-
-        animation: none !important;
-        opacity: .6;
-
-    }
-
+@media(prefers-reduced-motion:reduce) {
+    body #fraOrganizationBlock::before,body .container.main div.cave-grid::before,body .container.main div.mound-grid::before {animation:none !important;opacity:.6}
 }
-
-/* END V16.3 */
-
-/* ======================================
-   V17 - DRAGON CURRENCY
-   ====================================== */
-
-/* SILVER BEETLE */
 
 img[src*="icon-beetle-silver.png"] {
     content: url("https://yunussoyturk29.github.io/lioden-css/dragon-silver-beetle.png") !important;
-
     filter: drop-shadow(0 0 3px #67caff) !important;
 }
 
-/* GOLD BEETLE */
-
 img[src*="icon-beetle-gold.png"] {
     content: url("https://yunussoyturk29.github.io/lioden-css/dragon-gold-beetle.png") !important;
-
     filter: drop-shadow(0 0 3px #ffbc36) !important;
 }
 
-/* ICON SIZE */
-
-img[src*="icon-beetle-silver.png"],
-img[src*="icon-beetle-gold.png"] {
+img[src*="icon-beetle-silver.png"],img[src*="icon-beetle-gold.png"] {
     width: 20px !important;
     height: 20px !important;
     max-width: 20px !important;
     object-fit: contain !important;
     vertical-align: middle !important;
-
     border: none !important;
     border-radius: 0 !important;
     box-shadow: none !important;
 }
 
-/* ANIMATED TOPBAR ICONS */
-
-.topbar img[src*="icon-beetle-silver.png"],
-.topbar img[src*="icon-beetle-gold.png"] {
-    animation: royalCurrencyGlow
-        3s ease-in-out infinite;
-}
+.topbar img[src*="icon-beetle-silver.png"],.topbar img[src*="icon-beetle-gold.png"] {animation:royalCurrencyGlow 3s ease-in-out infinite}
 
 @keyframes royalCurrencyGlow {
-    0%, 100% {
-        opacity: .75;
-    }
-
-    50% {
-        opacity: 1;
-    }
+    0%,100% {opacity:.75}
+    50% {opacity:1}
 }
 
-/* CURRENCY TEXT COLORS */
+#silverBeetlesAmt {color:#b8e5ff !important;text-shadow:0 0 5px #468bb8 !important}
+#goldBeetlesAmt {color:#ffd36a !important;text-shadow:0 0 5px #d88c20 !important}
 
-#silverBeetlesAmt {
-    color: #b8e5ff !important;
-    text-shadow: 0 0 5px #468bb8 !important;
+@media(pointer:coarse),(max-width:768px) {
+    img[src*="icon-beetle-silver.png"],img[src*="icon-beetle-gold.png"] {width:18px !important;height:18px !important}
 }
 
-#goldBeetlesAmt {
-    color: #ffd36a !important;
-    text-shadow: 0 0 5px #d88c20 !important;
+@media(prefers-reduced-motion:reduce) {
+    .topbar img.icon {animation:none !important}
 }
 
-/* MOBILE SUPPORT */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    img[src*="icon-beetle-silver.png"],
-    img[src*="icon-beetle-gold.png"] {
-        width: 18px !important;
-        height: 18px !important;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .topbar img.icon {
-        animation: none !important;
-    }
-}
-
-/* END V17 */
-/* ======================================
-   V18 - DRAGON ORNAMENT DIVIDERS
-   ====================================== */
-
-/* SECTION HEADINGS */
-
-body .sidebar h3,
-body #player .top,
-body .container.main .table .top,
-body .container.main .panel-heading {
+body .sidebar h3,body #player .top,body .container.main .table .top,body .container.main .panel-heading {
     position: relative !important;
     overflow: visible !important;
     padding-top: 10px !important;
     padding-bottom: 10px !important;
 }
 
-/* GOLDEN DIVIDER LINE */
-
-body .sidebar h3::before,
-body #player .top::before,
-body .container.main .table .top::before,
-body .container.main .panel-heading::before {
+body .sidebar h3::before,body #player .top::before,body .container.main .table .top::before,body .container.main .panel-heading::before {
     content: "";
     position: absolute;
     left: 14px;
     right: 14px;
     bottom: -1px;
     height: 1px;
-
-    background: linear-gradient(
-        90deg,
-        transparent 0%,
-        #6f4923 15%,
-        #d9ae66 50%,
-        #6f4923 85%,
-        transparent 100%
-    );
-
-    box-shadow: 0 0 8px rgba(255, 175, 72, .35);
+    background: linear-gradient(90deg,transparent 0%,#6f4923 15%,#d9ae66 50%,#6f4923 85%,transparent 100%);
+    box-shadow: 0 0 8px rgba(255,175,72,.35);
 }
 
-/* CENTER ORNAMENT */
-
-body .sidebar h3::after,
-body #player .top::after,
-body .container.main .table .top::after,
-body .container.main .panel-heading::after {
+body .sidebar h3::after,body #player .top::after,body .container.main .table .top::after,body .container.main .panel-heading::after {
     content: "✦";
     position: absolute;
     left: 50%;
     bottom: -10px;
     transform: translateX(-50%);
-
     font-size: 13px;
     line-height: 1;
     color: #f1cf94;
-
     background: #111315;
     padding: 0 8px;
-
-    text-shadow:
-        0 0 8px rgba(255, 191, 90, .45),
-        0 1px 3px #000;
+    text-shadow: 0 0 8px rgba(255,191,90,.45),0 1px 3px #000;
 }
 
-/* MENU ORNAMENT */
+.navbar-nav>li>a {position:relative !important}
 
-.navbar-nav > li > a {
-    position: relative !important;
-}
-
-.navbar-nav > li > a::after {
+.navbar-nav>li>a::after {
     content: "";
     position: absolute;
     left: 50%;
     bottom: 8px;
     transform: translateX(-50%);
-
     width: 0;
     height: 2px;
     border-radius: 999px;
-
-    background: linear-gradient(
-        90deg,
-        transparent,
-        #dca75a,
-        #ffcb73,
-        #dca75a,
-        transparent
-    );
-
-    box-shadow: 0 0 8px rgba(255, 183, 79, .35);
+    background: linear-gradient(90deg,transparent,#dca75a,#ffcb73,#dca75a,transparent);
+    box-shadow: 0 0 8px rgba(255,183,79,.35);
     transition: width .28s ease;
 }
 
-.navbar-nav > li > a:hover::after {
-    width: 68%;
-}
-
-/* DECORATIVE HORIZONTAL RULES */
+.navbar-nav>li>a:hover::after {width:68%}
 
 body .container.main hr {
     border: 0 !important;
     height: 1px !important;
-    background: linear-gradient(
-        90deg,
-        transparent,
-        #7b542c,
-        #efc378,
-        #7b542c,
-        transparent
-    ) !important;
-    box-shadow: 0 0 8px rgba(255, 184, 85, .18);
+    background: linear-gradient(90deg,transparent,#7b542c,#efc378,#7b542c,transparent) !important;
+    box-shadow: 0 0 8px rgba(255,184,85,.18);
 }
 
-/* SOFT TITLE GLOW */
-
-body .sidebar h3,
-body #player .top,
-body .container.main .table .top,
-body .container.main .panel-heading {
-    text-shadow:
-        0 2px 3px #000,
-        0 0 8px rgba(255, 170, 74, .18) !important;
+body .sidebar h3,body #player .top,body .container.main .table .top,body .container.main .panel-heading {
+    text-shadow: 0 2px 3px #000,0 0 8px rgba(255,170,74,.18) !important;
 }
 
-/* MOBILE */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    body .sidebar h3::after,
-    body #player .top::after,
-    body .container.main .table .top::after,
-    body .container.main .panel-heading::after {
-        font-size: 11px;
-        bottom: -9px;
-        padding: 0 6px;
-    }
-
-    .navbar-nav > li > a:hover::after {
-        width: 52%;
-    }
+@media(pointer:coarse),(max-width:768px) {
+    body .sidebar h3::after,body #player .top::after,body .container.main .table .top::after,body .container.main .panel-heading::after {font-size:11px;bottom:-9px;padding:0 6px}
+    .navbar-nav>li>a:hover::after {width:52%}
 }
 
-/* REDUCED MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-    .navbar-nav > li > a::after {
-        transition: none !important;
-    }
+@media(prefers-reduced-motion:reduce) {
+    .navbar-nav>li>a::after {transition:none !important}
 }
 
-/* END V18 */
-
-/* ======================================
-   V19 - DRAGON ROYAL ORNAMENTS
-   ====================================== */
-
-/* DRAGON CORNER SETTINGS */
-
-body .sidebar .panel,
-body .container.main div.cave-grid,
-body .container.main div.mound-grid {
+body .sidebar .panel,body .container.main div.cave-grid,body .container.main div.mound-grid {
     position: relative !important;
-
     --dragon-corner-size: 48px;
-    --dragon-corner-image:
-        url("https://yunussoyturk29.github.io/lioden-css/dragon-corner.png");
+    --dragon-corner-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-corner.png");
 }
 
-/* DECORATIVE DRAGON CORNERS */
-
-body .sidebar .panel::after,
-body .container.main div.cave-grid::after,
-body .container.main div.mound-grid::after {
-
+body .sidebar .panel::after,body .container.main div.cave-grid::after,body .container.main div.mound-grid::after {
     content: "";
     position: absolute;
     inset: 2px;
     z-index: 3;
     pointer-events: none;
-
-    background-image:
-        var(--dragon-corner-image),
-        linear-gradient(#c69b5d,#c69b5d),
-        linear-gradient(#c69b5d,#c69b5d),
-        linear-gradient(#c69b5d,#c69b5d),
-        linear-gradient(#c69b5d,#c69b5d);
-
-    background-position:
-        top right,
-        top left,
-        top left,
-        bottom right,
-        bottom right;
-
-    background-size:
-        var(--dragon-corner-size)
-        var(--dragon-corner-size),
-        14px 1px,
-        1px 14px,
-        14px 1px,
-        1px 14px;
-
+    background-image: var(--dragon-corner-image),linear-gradient(#c69b5d,#c69b5d),linear-gradient(#c69b5d,#c69b5d),linear-gradient(#c69b5d,#c69b5d),linear-gradient(#c69b5d,#c69b5d);
+    background-position: top right,top left,top left,bottom right,bottom right;
+    background-size: var(--dragon-corner-size) var(--dragon-corner-size),14px 1px,1px 14px,14px 1px,1px 14px;
     background-repeat: no-repeat;
-
-    filter: drop-shadow(
-        0 0 3px rgba(255,160,45,.30)
-    );
-
+    filter: drop-shadow(0 0 3px rgba(255,160,45,.30));
     transition: filter .4s ease;
 }
 
-/* DRAGON CORNER SIZES */
+body .sidebar .panel {--dragon-corner-size:38px}
+body .container.main div.cave-grid {--dragon-corner-size:55px}
+body .container.main div.mound-grid {--dragon-corner-size:42px}
 
-body .sidebar .panel {
-    --dragon-corner-size: 38px;
+body .sidebar .panel:hover::after,body .container.main div.cave-grid:hover::after,body .container.main div.mound-grid:hover::after {
+    filter: brightness(1.2) drop-shadow(0 0 5px #e7a34c);
 }
 
-body .container.main div.cave-grid {
-    --dragon-corner-size: 55px;
+body .container.main .btn,body .sidebar .btn {
+    box-shadow: inset 0 0 0 2px rgba(0,0,0,.45),inset 0 0 8px rgba(255,170,60,.10),0 2px 5px rgba(0,0,0,.45) !important;
 }
 
-body .container.main div.mound-grid {
-    --dragon-corner-size: 42px;
+@media(pointer:coarse),(max-width:768px) {
+    body .sidebar .panel {--dragon-corner-size:30px}
+    body .container.main div.cave-grid {--dragon-corner-size:38px}
+    body .container.main div.mound-grid {--dragon-corner-size:32px}
 }
 
-/* GOLDEN BORDER GLOW */
-
-body .sidebar .panel:hover::after,
-body .container.main div.cave-grid:hover::after,
-body .container.main div.mound-grid:hover::after {
-
-    filter:
-        brightness(1.2)
-        drop-shadow(0 0 5px #e7a34c);
+@media(prefers-reduced-motion:reduce) {
+    body .sidebar .panel::after,body .container.main div.cave-grid::after,body .container.main div.mound-grid::after {transition:none !important}
 }
 
-/* ROYAL BUTTON DETAILS */
-
-body .container.main .btn,
-body .sidebar .btn {
-    box-shadow:
-        inset 0 0 0 2px rgba(0,0,0,.45),
-        inset 0 0 8px rgba(255,170,60,.10),
-        0 2px 5px rgba(0,0,0,.45) !important;
-}
-
-/* MOBILE SUPPORT */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    body .sidebar .panel {
-        --dragon-corner-size: 30px;
-    }
-
-    body .container.main div.cave-grid {
-        --dragon-corner-size: 38px;
-    }
-
-    body .container.main div.mound-grid {
-        --dragon-corner-size: 32px;
-    }
-}
-
-/* REDUCED MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-
-    body .sidebar .panel::after,
-    body .container.main div.cave-grid::after,
-    body .container.main div.mound-grid::after {
-        transition: none !important;
-    }
-}
-
-/* END V19 */
-
-/* V19.1 - DRAGON CORNER ENHANCEMENT */
-
-body .sidebar .panel {
-    --dragon-corner-size: 65px;
-    overflow: visible !important;
-}
+body .sidebar .panel {--dragon-corner-size:65px;overflow:visible !important}
 
 body .sidebar .panel::after {
     inset: -7px -7px 3px 3px;
-
-    filter:
-        brightness(1.25)
-        drop-shadow(0 0 5px rgba(255,170,60,.40));
+    filter: brightness(1.25) drop-shadow(0 0 5px rgba(255,170,60,.40));
 }
 
-/* MOBILE */
-
-@media (pointer: coarse), (max-width: 768px) {
-    body .sidebar .panel {
-        --dragon-corner-size: 45px;
-    }
-
-    body .sidebar .panel::after {
-        inset: -3px -3px 3px 3px;
-    }
-}
-/* V19.2 - SIDEBAR LINE ALIGN FIX */
-
-/* panel dış taşmasını daha kontrollü yap */
-body .sidebar .panel {
-    overflow: visible !important;
+@media(pointer:coarse),(max-width:768px) {
+    body .sidebar .panel {--dragon-corner-size:45px}
+    body .sidebar .panel::after {inset:-3px -3px 3px 3px}
 }
 
-/* ejderha köşesini biraz içeri al */
+body .sidebar .panel {overflow:visible !important}
+
 body .sidebar .panel::after {
     inset: -4px -4px 4px 4px !important;
-    background-position:
-        top right,
-        top left,
-        top left,
-        bottom right,
-        bottom right !important;
+    background-position: top right,top left,top left,bottom right,bottom right !important;
 }
 
-/* başlık alt çizgileri ve yıldız hizası */
-body .sidebar h3 {
-    position: relative !important;
-    margin-bottom: 14px !important;
-    padding-bottom: 10px !important;
+body .sidebar h3 {position:relative !important;margin-bottom:14px !important;padding-bottom:10px !important}
+body .sidebar h3::before {left:10px !important;right:10px !important;bottom:-1px !important}
+body .sidebar h3::after {bottom:-9px !important;padding:0 6px !important}
+body .sidebar .panel {margin-top:8px !important}
+
+@media(pointer:coarse),(max-width:768px) {
+    body .sidebar .panel::after {inset:-2px -2px 4px 4px !important}
+    body .sidebar h3::before {left:8px !important;right:8px !important}
+    body .sidebar h3::after {bottom:-8px !important}
 }
-
-body .sidebar h3::before {
-    left: 10px !important;
-    right: 10px !important;
-    bottom: -1px !important;
-}
-
-body .sidebar h3::after {
-    bottom: -9px !important;
-    padding: 0 6px !important;
-}
-
-/* panel ile başlık arasında daha temiz hizalama */
-body .sidebar .panel {
-    margin-top: 8px !important;
-}
-
-/* mobil düzeltme */
-@media (pointer: coarse), (max-width: 768px) {
-    body .sidebar .panel::after {
-        inset: -2px -2px 4px 4px !important;
-    }
-
-    body .sidebar h3::before {
-        left: 8px !important;
-        right: 8px !important;
-    }
-
-    body .sidebar h3::after {
-        bottom: -8px !important;
-    }
-}
-
-/* V19.3 - CLEAN DRAGON CORNERS */
 
 body .sidebar .panel {
     position: relative !important;
@@ -2294,51 +1000,23 @@ body .sidebar .panel {
     border: 1px solid #a17b47 !important;
 }
 
-/* BAGIMSIZ EJDERHA SUSU */
-
 body .sidebar .panel::after {
     content: "" !important;
     position: absolute !important;
-
     inset: -3px -3px auto auto !important;
-
     width: 65px !important;
     height: 65px !important;
-
-    background: url("https://yunussoyturk29.github.io/lioden-css/dragon-corner.png")
-        top right / contain no-repeat !important;
-
+    background: url("https://yunussoyturk29.github.io/lioden-css/dragon-corner.png") top right / contain no-repeat !important;
     pointer-events: none !important;
     z-index: 3;
-
     filter: drop-shadow(0 0 4px #d49b5044);
 }
 
-/* YILDIZ ARKASINDAKI SIYAH KUTUYU KALDIR */
+body .sidebar h3::after {background:transparent !important;text-shadow:0 0 6px #ffca65 !important}
 
-body .sidebar h3::after {
-    background: transparent !important;
-    text-shadow: 0 0 6px #ffca65 !important;
+@media(pointer:coarse),(max-width:768px) {
+    body .sidebar .panel::after {width:45px !important;height:45px !important;inset:-2px -2px auto auto !important}
 }
-
-/* TELEFON AYARI */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    body .sidebar .panel::after {
-        width: 45px !important;
-        height: 45px !important;
-        inset: -2px -2px auto auto !important;
-    }
-}
-
-/* END V19.3 */
-
-/* ======================================
-   V20 - DRAGON WINGS & FIRE CRYSTAL
-   ====================================== */
-
-/* SECTION SPACING */
 
 body .sidebar h3 {
     position: relative !important;
@@ -2348,399 +1026,150 @@ body .sidebar h3 {
     overflow: visible !important;
 }
 
-/* REMOVE OLD GOLD LINE */
-
-body .sidebar h3::before {
-    display: none !important;
-}
-
-/* DRAGON WING DIVIDER */
+body .sidebar h3::before {display:none !important}
 
 body .sidebar h3::after {
     content: "" !important;
     display: block !important;
     position: absolute !important;
-
     left: 50% !important;
     bottom: 0 !important;
-
     transform: translateX(-50%) !important;
-
     width: 95% !important;
     height: 34px !important;
-
     padding: 0 !important;
-
-    background:
-        url("https://yunussoyturk29.github.io/lioden-css/dragon-divider.png")
-        center center / contain no-repeat !important;
-
+    background: url("https://yunussoyturk29.github.io/lioden-css/dragon-divider.png") center center / contain no-repeat !important;
     pointer-events: none !important;
-
-    filter: drop-shadow(
-        0 0 3px rgba(255,160,40,.35)
-    );
-
-    animation:
-        dragonCrystalGlow 4s ease-in-out infinite;
+    filter: drop-shadow(0 0 3px rgba(255,160,40,.35));
+    animation: dragonCrystalGlow 4s ease-in-out infinite;
 }
-
-/* ANIMATED CRYSTAL GLOW */
 
 @keyframes dragonCrystalGlow {
-
-    0%, 100% {
-        filter:
-            brightness(1)
-            drop-shadow(0 0 2px #b46a2555);
-    }
-
-    50% {
-        filter:
-            brightness(1.25)
-            drop-shadow(0 0 6px #ffb43a99);
-    }
+    0%,100% {filter:brightness(1) drop-shadow(0 0 2px #b46a2555)}
+    50% {filter:brightness(1.25) drop-shadow(0 0 6px #ffb43a99)}
 }
 
-/* MOBILE SUPPORT */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    body .sidebar h3 {
-        padding-bottom: 30px !important;
-    }
-
-    body .sidebar h3::after {
-        width: 90% !important;
-        height: 28px !important;
-        bottom: 0 !important;
-
-        animation-duration: 5s;
-    }
+@media(pointer:coarse),(max-width:768px) {
+    body .sidebar h3 {padding-bottom:30px !important}
+    body .sidebar h3::after {width:90% !important;height:28px !important;bottom:0 !important;animation-duration:5s}
 }
 
-/* REDUCED MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-
-    body .sidebar h3::after {
-        animation: none !important;
-    }
+@media(prefers-reduced-motion:reduce) {
+    body .sidebar h3::after {animation:none !important}
 }
-
-/* END V20 */
-
-/* ======================================
-   V21 - DRAGON LIVING ATMOSPHERE
-   ====================================== */
 
 body::before {
     content: "" !important;
     display: block !important;
     position: fixed !important;
     inset: 0 !important;
-
     pointer-events: none !important;
     z-index: 9998 !important;
-
-    background:
-        radial-gradient(
-            ellipse at 15% 85%,
-            rgba(200,195,185,.16),
-            transparent 35%
-        ),
-        radial-gradient(
-            ellipse at 75% 65%,
-            rgba(190,185,175,.12),
-            transparent 40%
-        ),
-        radial-gradient(
-            ellipse at 50% 100%,
-            rgba(180,175,165,.18),
-            transparent 45%
-        );
-
+    background: radial-gradient(ellipse at 15% 85%,rgba(200,195,185,.16),transparent 35%),radial-gradient(ellipse at 75% 65%,rgba(190,185,175,.12),transparent 40%),radial-gradient(ellipse at 50% 100%,rgba(180,175,165,.18),transparent 45%);
     background-size: 180% 100%;
-
-    animation:
-        dragonAtmosphere 35s ease-in-out infinite alternate;
+    animation: dragonAtmosphere 35s ease-in-out infinite alternate;
 }
-
-/* MOVING FOG */
 
 @keyframes dragonAtmosphere {
-
-    0% {
-        background-position:
-            0% center,
-            100% center,
-            20% center;
-
-        opacity: .45;
-    }
-
-    50% {
-        opacity: .75;
-    }
-
-    100% {
-        background-position:
-            100% center,
-            0% center,
-            80% center;
-
-        opacity: .45;
-    }
+    0% {background-position:0% center,100% center,20% center;opacity:.45}
+    50% {opacity:.75}
+    100% {background-position:100% center,0% center,80% center;opacity:.45}
 }
 
-/* MOBILE ATMOSPHERE */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    body::before {
-        animation-duration: 45s;
-    }
+@media(pointer:coarse),(max-width:768px) {
+    body::before {animation-duration:45s}
 }
 
-/* REDUCED MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-
-    body::before {
-        animation: none !important;
-        opacity: .35;
-    }
+@media(prefers-reduced-motion:reduce) {
+    body::before {animation:none !important;opacity:.35}
 }
 
-/* END V21 */
-/* ======================================
-   V23 - DRAGON GUARDIANS
-   ====================================== */
+body .container.main {position:relative !important;overflow:visible !important}
 
-body .container.main {
-    position: relative !important;
-    overflow: visible !important;
-}
-
-/* GUARDIAN DRAGONS */
-
-body .container.main::before,
-body .container.main::after {
+body .container.main::before,body .container.main::after {
     content: "";
     position: fixed;
     top: 145px;
     width: 120px;
     height: 120px;
-
-    background:
-        url("https://yunussoyturk29.github.io/lioden-css/dragon-corner.png")
-        center center / contain no-repeat;
-
+    background: url("https://yunussoyturk29.github.io/lioden-css/dragon-corner.png") center center / contain no-repeat;
     pointer-events: none;
     z-index: 15;
     opacity: .88;
-
-    filter:
-        brightness(1.08)
-        drop-shadow(0 0 8px rgba(255,170,60,.30));
+    filter: brightness(1.08) drop-shadow(0 0 8px rgba(255,170,60,.30));
 }
 
-/* LEFT GUARDIAN */
-
-body .container.main::before {
-    left: 8px;
-    transform: scaleX(-1) rotate(-10deg);
-}
-
-/* RIGHT GUARDIAN */
-
-body .container.main::after {
-    right: 8px;
-    transform: rotate(10deg);
-}
-
-/* SOFT GLOW ANIMATION */
-
-body .container.main::before,
-body .container.main::after {
-    animation: guardianGlow 4.5s ease-in-out infinite;
-}
+body .container.main::before {left:8px;transform:scaleX(-1) rotate(-10deg)}
+body .container.main::after {right:8px;transform:rotate(10deg)}
+body .container.main::before,body .container.main::after {animation:guardianGlow 4.5s ease-in-out infinite}
 
 @keyframes guardianGlow {
-    0%, 100% {
-        opacity: .72;
-        filter:
-            brightness(1)
-            drop-shadow(0 0 6px rgba(255,170,60,.22));
-    }
-
-    50% {
-        opacity: .96;
-        filter:
-            brightness(1.15)
-            drop-shadow(0 0 12px rgba(255,185,90,.42));
-    }
+    0%,100% {opacity:.72;filter:brightness(1) drop-shadow(0 0 6px rgba(255,170,60,.22))}
+    50% {opacity:.96;filter:brightness(1.15) drop-shadow(0 0 12px rgba(255,185,90,.42))}
 }
 
-/* KEEP MAIN CONTENT ABOVE NORMAL FLOW */
-body .container.main > * {
-    position: relative;
-    z-index: 2;
+body .container.main>* {position:relative;z-index:2}
+
+@media(pointer:coarse),(max-width:768px) {
+    body .container.main::before,body .container.main::after {top:118px;width:72px;height:72px;opacity:.72}
+    body .container.main::before {left:4px}
+    body .container.main::after {right:4px}
 }
 
-/* MOBILE VERSION */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    body .container.main::before,
-    body .container.main::after {
-        top: 118px;
-        width: 72px;
-        height: 72px;
-        opacity: .72;
-    }
-
-    body .container.main::before {
-        left: 4px;
-    }
-
-    body .container.main::after {
-        right: 4px;
-    }
+@media(prefers-reduced-motion:reduce) {
+    body .container.main::before,body .container.main::after {animation:none !important}
 }
 
-/* REDUCED MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-    body .container.main::before,
-    body .container.main::after {
-        animation: none !important;
-    }
-}
-
-/* END V23 */
-
-/* ======================================
-   V23.1 - ROYAL DRAGON GUARDIANS
-   ====================================== */
-
-/* GUARDIAN SETTINGS */
-
-body .container.main::before,
-body .container.main::after {
+body .container.main::before,body .container.main::after {
     content: "";
     display: none;
     position: fixed;
     bottom: 15px;
-
-    width: clamp(0px,
-        calc((100vw - 1170px) / 2 - 12px),
-        230px);
-
+    width: clamp(0px,calc((100vw - 1170px)/2 - 12px),230px);
     height: 65vh;
     max-height: 480px;
-
     background-size: contain;
     background-position: center bottom;
     background-repeat: no-repeat;
-
     pointer-events: none;
     z-index: 15;
-
-    filter: drop-shadow(
-        0 0 10px rgba(255,160,45,.35)
-    );
-
-    animation: royalGuardianBreath
-        6s ease-in-out infinite;
+    filter: drop-shadow(0 0 10px rgba(255,160,45,.35));
+    animation: royalGuardianBreath 6s ease-in-out infinite;
 }
-
-/* LEFT DRAGON */
 
 body .container.main::before {
     left: 5px;
-
     background-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-guardian-left.png");
 }
 
-/* RIGHT DRAGON */
-
 body .container.main::after {
     right: 5px;
-
     background-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-guardian-right.png");
-
     animation-delay: -3s;
 }
 
-/* DESKTOP DISPLAY */
-
-@media (min-width: 1320px) and (pointer: fine) {
-
-    body .container.main::before,
-    body .container.main::after {
-        display: block;
-    }
+@media(min-width:1320px) and (pointer:fine) {
+    body .container.main::before,body .container.main::after {display:block}
 }
-
-/* SOFT BREATHING ANIMATION */
 
 @keyframes royalGuardianBreath {
-
-    0%, 100% {
-        transform: translateY(0);
-        filter: brightness(.95)
-            drop-shadow(0 0 6px #bc762744);
-    }
-
-    50% {
-        transform: translateY(-5px);
-        filter: brightness(1.12)
-            drop-shadow(0 0 12px #ffb34866);
-    }
+    0%,100% {transform:translateY(0);filter:brightness(.95) drop-shadow(0 0 6px #bc762744)}
+    50% {transform:translateY(-5px);filter:brightness(1.12) drop-shadow(0 0 12px #ffb34866)}
 }
 
-/* MOBILE AND SMALL SCREENS */
-
-@media (max-width: 1319px), (pointer: coarse) {
-
-    body .container.main::before,
-    body .container.main::after {
-        display: none !important;
-    }
-
+@media(max-width:1319px),(pointer:coarse) {
+    body .container.main::before,body .container.main::after {display:none !important}
     .col-md-9 h1:first-of-type {
-        background-image:
-            url("https://yunussoyturk29.github.io/lioden-css/dragon-guardian-left.png"),
-            url("https://yunussoyturk29.github.io/lioden-css/dragon-guardian-right.png");
-
-        background-position:
-            left 5px bottom 5px,
-            right 5px bottom 5px;
-
-        background-size:
-            auto 42px,
-            auto 42px;
-
+        background-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-guardian-left.png"),url("https://yunussoyturk29.github.io/lioden-css/dragon-guardian-right.png");
+        background-position: left 5px bottom 5px,right 5px bottom 5px;
+        background-size: auto 42px,auto 42px;
         background-repeat: no-repeat;
     }
 }
 
-/* REDUCED MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-
-    body .container.main::before,
-    body .container.main::after {
-        animation: none !important;
-    }
+@media(prefers-reduced-motion:reduce) {
+    body .container.main::before,body .container.main::after {animation:none !important}
 }
-
-/* END V23.1 */
-
-/* ======================================
-   V26 - EYES OF THE DRAGON
-   ====================================== */
 
 .dragon-eyes-v26 {
     position: relative;
@@ -2748,128 +1177,45 @@ body .container.main::after {
     justify-content: center;
     align-items: center;
     gap: 18px;
-
     width: 140px;
     height: 65px;
     margin: 10px auto;
-
     pointer-events: none;
     z-index: 10;
-
-    animation: dragonEyesAwaken
-        7s ease-in-out infinite;
+    animation: dragonEyesAwaken 7s ease-in-out infinite;
 }
 
-/* DRAGON EYE SHAPE */
-
-.dragon-eyes-v26::before,
-.dragon-eyes-v26::after {
+.dragon-eyes-v26::before,.dragon-eyes-v26::after {
     content: "";
     display: block;
-
     width: 55px;
     height: 25px;
-
-    background:
-        radial-gradient(
-            ellipse 8% 85% at 50% 60%,
-            #000 85%,
-            transparent 100%
-        ),
-        radial-gradient(
-            ellipse at 50% 60%,
-            #fffac2 4%,
-            #ffd042 25%,
-            #c45b09 60%,
-            #2b1002 95%
-        );
-
-    clip-path: polygon(
-        0 10%,
-        25% 23%,
-        65% 35%,
-        100% 65%,
-        76% 95%,
-        33% 85%,
-        10% 52%
-    );
+    background: radial-gradient(ellipse 8% 85% at 50% 60%,#000 85%,transparent 100%),radial-gradient(ellipse at 50% 60%,#fffac2 4%,#ffd042 25%,#c45b09 60%,#2b1002 95%);
+    clip-path: polygon(0 10%,25% 23%,65% 35%,100% 65%,76% 95%,33% 85%,10% 52%);
 }
 
-.dragon-eyes-v26::after {
-    transform: scaleX(-1);
-}
-
-/* GLOW ANIMATION */
+.dragon-eyes-v26::after {transform:scaleX(-1)}
 
 @keyframes dragonEyesAwaken {
-
-    0%, 100% {
-        opacity: .14;
-        filter: drop-shadow(0 0 2px #a14e12);
-    }
-
-    50% {
-        opacity: 1;
-        filter: drop-shadow(0 0 15px #ff8c27);
-    }
-
-    75% {
-        opacity: .70;
-    }
+    0%,100% {opacity:.14;filter:drop-shadow(0 0 2px #a14e12)}
+    50% {opacity:1;filter:drop-shadow(0 0 15px #ff8c27)}
+    75% {opacity:.70}
 }
 
-/* DESKTOP POSITION */
-
-@media (min-width: 1320px) and (pointer: fine) {
-
+@media(min-width:1320px) and (pointer:fine) {
     .dragon-eyes-v26 {
         position: fixed;
         top: 25vh;
         left: 8px;
-
-        width: clamp(
-            65px,
-            calc((100vw - 1170px) / 2 - 16px),
-            180px
-        );
+        width: clamp(65px,calc((100vw - 1170px)/2 - 16px),180px);
     }
 }
 
-/* MOBILE SUPPORT */
-
-@media (pointer: coarse), (max-width: 768px) {
-
-    .dragon-eyes-v26 {
-        width: 110px;
-        height: 45px;
-        animation-duration: 9s;
-    }
-
-    .dragon-eyes-v26::before,
-    .dragon-eyes-v26::after {
-        width: 42px;
-        height: 19px;
-    }
+@media(pointer:coarse),(max-width:768px) {
+    .dragon-eyes-v26 {width:110px;height:45px;animation-duration:9s}
+    .dragon-eyes-v26::before,.dragon-eyes-v26::after {width:42px;height:19px}
 }
 
-/* REDUCED MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-    .dragon-eyes-v26 {
-        animation: none !important;
-        opacity: .75;
-    }
+@media(prefers-reduced-motion:reduce) {
+    .dragon-eyes-v26 {animation:none !important;opacity:.75}
 }
-
-/* END V26 */
-
-
-
-
-
-
-
-
-
-
-
