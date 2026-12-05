@@ -1842,6 +1842,90 @@ body #fraOrganizationBlock::before {
 
 /* END V16.3 */
 
+/* ======================================
+   V17 - DRAGON CURRENCY
+   ====================================== */
+
+/* SILVER BEETLE */
+
+img[src*="icon-beetle-silver.png"] {
+    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-silver-beetle.png") !important;
+
+    filter: drop-shadow(0 0 3px #67caff) !important;
+}
+
+/* GOLD BEETLE */
+
+img[src*="icon-beetle-gold.png"] {
+    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-gold-beetle.png") !important;
+
+    filter: drop-shadow(0 0 3px #ffbc36) !important;
+}
+
+/* ICON SIZE */
+
+img[src*="icon-beetle-silver.png"],
+img[src*="icon-beetle-gold.png"] {
+    width: 20px !important;
+    height: 20px !important;
+    max-width: 20px !important;
+    object-fit: contain !important;
+    vertical-align: middle !important;
+
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+
+/* ANIMATED TOPBAR ICONS */
+
+.topbar img[src*="icon-beetle-silver.png"],
+.topbar img[src*="icon-beetle-gold.png"] {
+    animation: royalCurrencyGlow
+        3s ease-in-out infinite;
+}
+
+@keyframes royalCurrencyGlow {
+    0%, 100% {
+        opacity: .75;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+/* CURRENCY TEXT COLORS */
+
+#silverBeetlesAmt {
+    color: #b8e5ff !important;
+    text-shadow: 0 0 5px #468bb8 !important;
+}
+
+#goldBeetlesAmt {
+    color: #ffd36a !important;
+    text-shadow: 0 0 5px #d88c20 !important;
+}
+
+/* MOBILE SUPPORT */
+
+@media (pointer: coarse), (max-width: 768px) {
+
+    img[src*="icon-beetle-silver.png"],
+    img[src*="icon-beetle-gold.png"] {
+        width: 18px !important;
+        height: 18px !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .topbar img.icon {
+        animation: none !important;
+    }
+}
+
+/* END V17 */
+
 
 
 
