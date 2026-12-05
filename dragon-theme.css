@@ -1040,6 +1040,230 @@ body .container.main .mound-grid img {
 
 /* END V12 */
 
+/* ======================================
+   V13 - DRAGON ROYAL INTERFACE
+   ====================================== */
+
+/* ROYAL SIDEBAR PANELS */
+
+body .sidebar .panel {
+    background:
+        repeating-linear-gradient(
+            135deg,
+            rgba(255,255,255,.015) 0px,
+            rgba(255,255,255,.015) 1px,
+            transparent 1px,
+            transparent 6px
+        ),
+        linear-gradient(
+            145deg,
+            #25221e,
+            #101214
+        ) !important;
+
+    border: 1px solid #a17b47 !important;
+
+    box-shadow:
+        inset 0 0 0 2px #151310,
+        inset 0 0 0 3px #513b25,
+        0 4px 12px rgba(0,0,0,.4) !important;
+
+    border-radius: 4px !important;
+}
+
+/* SIDEBAR HEADINGS */
+
+.sidebar h3 {
+    padding: 8px 0 !important;
+    border-bottom: 1px solid #92693c !important;
+
+    text-shadow:
+        0 2px 3px #000,
+        0 0 8px #9b531f !important;
+}
+
+/* METALLIC STATUS BARS */
+
+body .sidebar .progress {
+    background: #211e1b !important;
+    height: 19px !important;
+    border: 1px solid #9a743f !important;
+    border-radius: 3px !important;
+
+    box-shadow:
+        inset 0 2px 5px #000 !important;
+
+    margin-bottom: 7px !important;
+}
+
+body .sidebar .progress-bar {
+    background:
+        repeating-linear-gradient(
+            120deg,
+            transparent 0px,
+            transparent 8px,
+            rgba(0,0,0,.12) 8px,
+            rgba(0,0,0,.12) 10px
+        ),
+        linear-gradient(
+            180deg,
+            #e7b965,
+            #95602d
+        ) !important;
+
+    box-shadow:
+        inset 0 1px 2px #ffffff44 !important;
+}
+
+/* RED - DANGER */
+
+body .sidebar .progress-bar-danger {
+    background: linear-gradient(
+        180deg,
+        #ce7651,
+        #722b23
+    ) !important;
+}
+
+/* GREEN - SUCCESS */
+
+body .sidebar .progress-bar-success {
+    background: linear-gradient(
+        180deg,
+        #9ca96b,
+        #42562e
+    ) !important;
+}
+
+/* BLUE - INFORMATION */
+
+body .sidebar .progress-bar-info {
+    background: linear-gradient(
+        180deg,
+        #82b3c2,
+        #345663
+    ) !important;
+}
+
+body .sidebar .progress div {
+    color: #fff4db !important;
+    text-shadow: 0 1px 3px #000 !important;
+}
+
+/* ROYAL INFORMATION TABLES */
+
+body .container.main .inner-table .left {
+    background: linear-gradient(
+        110deg,
+        #30251a,
+        #211b16
+    ) !important;
+
+    color: #ebc78c !important;
+    border-color: #725333 !important;
+}
+
+body .container.main .inner-table .right {
+    background: rgba(17,19,22,.90) !important;
+    border-color: #53432d !important;
+}
+
+/* ROYAL TABLE HEADINGS */
+
+body .container.main .table .top,
+body .container.main .table th {
+
+    background: linear-gradient(
+        90deg,
+        #171412,
+        #53371f,
+        #2a2017,
+        #171412
+    ) !important;
+
+    border-bottom: 1px solid #ba9057 !important;
+    color: #f4d39b !important;
+}
+
+/* DRAGON CAVE HOVER */
+
+body .container.main .cave-grid img,
+body .container.main .mound-grid img {
+    transition: filter .35s ease !important;
+}
+
+body .container.main .cave-grid:hover img,
+body .container.main .mound-grid:hover img {
+    filter:
+        brightness(1.20)
+        saturate(1.15) !important;
+}
+
+body .container.main div.cave-grid:hover,
+body .container.main div.mound-grid:hover {
+    border-color: #ffce87 !important;
+
+    box-shadow:
+        0 0 0 2px #372218,
+        0 0 18px rgba(255,111,25,.45) !important;
+}
+
+/* NAVIGATION FIRE EFFECT */
+
+.navbar-nav > li > a {
+    transition: box-shadow .3s,
+                color .3s !important;
+}
+
+.navbar-nav > li > a:hover {
+    box-shadow:
+        inset 0 -3px 0 #d58a3d,
+        inset 0 -12px 18px -12px #ff7800 !important;
+
+    color: #ffe2aa !important;
+}
+
+/* GOLDEN SEPARATORS */
+
+.col-md-9 hr {
+    border: 0 !important;
+    height: 1px !important;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #a47a43,
+        #e5be7d,
+        #a47a43,
+        transparent
+    ) !important;
+}
+
+/* MOBILE OPTIMIZATION */
+
+@media (pointer: coarse), (max-width: 768px) {
+
+    body .sidebar .progress {
+        height: 18px !important;
+    }
+
+    body .container.main .cave-grid img,
+    body .container.main .mound-grid img {
+        transition: none !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body .container.main .cave-grid img,
+    body .container.main .mound-grid img,
+    .navbar-nav > li > a {
+        transition: none !important;
+    }
+}
+
+/* END V13 */
+
+
 
 
 
