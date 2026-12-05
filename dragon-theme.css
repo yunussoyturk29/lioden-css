@@ -315,5 +315,66 @@ footer a,
 
     h1, h2, h3, h4 {
         font-size: 90% !important;
+       
     }
+}
+
+/* DRAGON THEME V2 - FIX */
+
+.container.main {
+    background: rgba(10, 12, 14, 0.35) !important;
+    border: 1px solid #6e593a !important;
+}
+
+.col-md-9,
+.col-md-9.col-xs-12 {
+    background: rgba(13, 16, 19, 0.78) !important;
+    color: #e8dcc2 !important;
+}
+
+.sidebar.col-md-3 {
+    background: transparent !important;
+}
+
+.table, .panel, .well, .feature {
+    background: rgba(18, 21, 24, 0.88) !important;
+    border-radius: 5px !important;
+    box-shadow: none !important;
+    border: 1px solid #776043 !important;
+}
+
+td, th, .left, .right, .bottom {
+    background: rgba(22, 25, 28, 0.75) !important;
+    color: #e8dcc2 !important;
+}
+
+.top, .panel-heading {
+    background: linear-gradient(90deg, #382d20, #17191c) !important;
+    color: #e8c88d !important;
+}
+
+.comment, .comment:nth-child(odd),
+.comment:nth-child(even) {
+    background: #191c20 !important;
+    color: #e8dcc2 !important;
+}
+
+.progress {
+    background: #292929 !important;
+    border: 1px solid #776043 !important;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg, #60401e, #c39a55) !important;
+}
+
+.alert {
+    background: rgba(30, 27, 24, 0.9) !important;
+    color: #e8dcc2 !important;
+    border-radius: 5px !important;
+}
+
+h1 {
+    color: #e8c88d !important;
+    text-shadow: 0 2px 8px black !important;
 }
