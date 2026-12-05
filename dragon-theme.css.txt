@@ -1,0 +1,319 @@
+/* =========================================================
+   LIODEN DRAGON DEN THEME
+   Dark fantasy / realistic dragon version
+   İlk deneme sürümü
+   ========================================================= */
+
+/* ---------- FONTLAR ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Libre+Baskerville:wght@400;700&display=swap');
+
+/* ---------- GENEL ARKA PLAN ---------- */
+html, body {
+    background:
+        linear-gradient(rgba(10, 8, 8, 0.72), rgba(10, 8, 8, 0.82)),
+        url('https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1600&q=80') center center / cover fixed no-repeat !important;
+    color: #e8dcc2 !important;
+    font-family: 'Libre Baskerville', serif !important;
+}
+
+/* Ana içerik alanı */
+.container.main, .container, .content {
+    background: transparent !important;
+}
+
+/* ---------- ÜST BAR / MENÜLER ---------- */
+.navbar,
+.topbar,
+#header,
+header {
+    background: linear-gradient(180deg, rgba(22,18,18,0.95), rgba(10,10,10,0.92)) !important;
+    border-bottom: 1px solid rgba(187, 145, 74, 0.65) !important;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.55) !important;
+}
+
+.navbar a,
+.topbar a,
+#header a,
+header a,
+.breadcrumb a,
+.nav a {
+    color: #e4c98f !important;
+    font-family: 'Cinzel', serif !important;
+    text-shadow: 0 0 6px rgba(0,0,0,0.6) !important;
+}
+
+.navbar a:hover,
+.topbar a:hover,
+#header a:hover,
+header a:hover,
+.breadcrumb a:hover,
+.nav a:hover {
+    color: #fff1c7 !important;
+    text-shadow: 0 0 10px rgba(255, 215, 140, 0.65) !important;
+}
+
+/* ---------- BAŞLIKLAR ---------- */
+h1, h2, h3, h4, h5, h6,
+.panel-heading,
+.card-header {
+    font-family: 'Cinzel', serif !important;
+    color: #f2d79c !important;
+    letter-spacing: 1px !important;
+    text-shadow: 0 1px 0 #000, 0 0 8px rgba(201, 153, 70, 0.25) !important;
+}
+
+/* ---------- PANEL VE KUTULAR ---------- */
+.panel,
+.card,
+.box,
+.table,
+.table-responsive,
+.feature,
+.comment-box,
+div[style*="background"],
+.well {
+    background: linear-gradient(180deg, rgba(22,17,17,0.88), rgba(10,10,10,0.82)) !important;
+    border: 1px solid rgba(173, 128, 57, 0.65) !important;
+    border-radius: 16px !important;
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.45),
+        inset 0 0 0 1px rgba(255, 226, 170, 0.06) !important;
+    color: #eadfc8 !important;
+    overflow: hidden !important;
+}
+
+/* Panel başlıkları */
+.panel-heading,
+.card-header,
+.table .top,
+.feature h2,
+.feature h3 {
+    background: linear-gradient(90deg, rgba(88,55,18,0.55), rgba(30,20,14,0.35)) !important;
+    border-bottom: 1px solid rgba(201, 153, 70, 0.45) !important;
+    color: #f2d79c !important;
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+}
+
+/* ---------- YAZILAR ---------- */
+p, span, div, td, th, li, small {
+    color: #eadfc8 !important;
+}
+
+.text-muted,
+small,
+.text-center small {
+    color: #c3b394 !important;
+}
+
+/* ---------- LİNKLER ---------- */
+a {
+    color: #e0b96b !important;
+    transition: all 0.25s ease !important;
+}
+
+a:hover {
+    color: #fff0c2 !important;
+    text-decoration: none !important;
+}
+
+/* ---------- TABLOLAR ---------- */
+.table,
+.table-striped,
+.table-bordered {
+    background: rgba(20, 15, 15, 0.82) !important;
+}
+
+.table th,
+.table td {
+    border-color: rgba(173, 128, 57, 0.25) !important;
+    background: transparent !important;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background: rgba(255, 224, 168, 0.035) !important;
+}
+
+.table-hover tbody tr:hover {
+    background: rgba(255, 214, 120, 0.08) !important;
+}
+
+/* ---------- BUTONLAR ---------- */
+button,
+.btn,
+input[type="submit"],
+input[type="button"] {
+    background: linear-gradient(180deg, #7a5727, #4f3417) !important;
+    color: #f8ecd0 !important;
+    border: 1px solid #c49a52 !important;
+    border-radius: 12px !important;
+    font-family: 'Cinzel', serif !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3) !important;
+    transition: all 0.25s ease !important;
+}
+
+button:hover,
+.btn:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover {
+    background: linear-gradient(180deg, #9a7237, #64411d) !important;
+    color: #fff6de !important;
+    box-shadow: 0 0 14px rgba(255, 199, 92, 0.28) !important;
+    transform: translateY(-1px);
+}
+
+/* ---------- INPUT / FORM ---------- */
+input,
+textarea,
+select {
+    background: rgba(20, 16, 16, 0.88) !important;
+    color: #f1e7d0 !important;
+    border: 1px solid rgba(191, 148, 78, 0.55) !important;
+    border-radius: 10px !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none !important;
+    box-shadow: 0 0 10px rgba(225, 180, 93, 0.25) !important;
+    border-color: #d1a257 !important;
+}
+
+/* ---------- BREADCRUMB ---------- */
+.breadcrumb {
+    background: rgba(16, 12, 12, 0.75) !important;
+    border: 1px solid rgba(173, 128, 57, 0.45) !important;
+    border-radius: 12px !important;
+}
+
+/* ---------- SEKME / TABLAR ---------- */
+.nav-tabs,
+.nav-pills {
+    border-bottom: 1px solid rgba(173, 128, 57, 0.35) !important;
+}
+
+.nav-tabs > li > a,
+.nav-pills > li > a {
+    background: rgba(18, 14, 14, 0.7) !important;
+    color: #e4c98f !important;
+    border: 1px solid rgba(173, 128, 57, 0.3) !important;
+    border-radius: 12px 12px 0 0 !important;
+    margin-right: 4px !important;
+    font-family: 'Cinzel', serif !important;
+}
+
+.nav-tabs > li > a:hover,
+.nav-pills > li > a:hover,
+.nav-tabs > li.active > a,
+.nav-pills > li.active > a {
+    background: linear-gradient(180deg, rgba(89,57,24,0.95), rgba(33,24,18,0.95)) !important;
+    color: #fff0c2 !important;
+}
+
+/* ---------- GÖRSELLER ---------- */
+img {
+    border-radius: 12px !important;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25) !important;
+}
+
+img:hover {
+    filter: brightness(1.03);
+}
+
+/* ---------- ASLAN / PROFİL GÖRSELLERİ ---------- */
+img[src*="lion"],
+img[src*="dynasty"],
+img[src*="cave"],
+img[src*="avatars"],
+img[src*="player"] {
+    border: 1px solid rgba(201, 153, 70, 0.55) !important;
+    box-shadow:
+        0 6px 20px rgba(0,0,0,0.35),
+        0 0 10px rgba(255, 203, 112, 0.12) !important;
+}
+
+/* ---------- SCROLLBAR ---------- */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(15, 12, 12, 0.9);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #7b5626, #4a3014);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #9c7340, #5d3b18);
+}
+
+/* ---------- ÖZEL VURGU KUTULARI ---------- */
+blockquote,
+.alert,
+.alert-info,
+.alert-success,
+.alert-warning {
+    background: rgba(40, 28, 18, 0.55) !important;
+    border: 1px solid rgba(196, 154, 82, 0.45) !important;
+    color: #f3e5c5 !important;
+    border-radius: 14px !important;
+}
+
+/* ---------- FOOTER ---------- */
+footer,
+#footer {
+    background: rgba(10,10,10,0.92) !important;
+    border-top: 1px solid rgba(173, 128, 57, 0.45) !important;
+    color: #bfae8c !important;
+}
+
+footer a,
+#footer a {
+    color: #d8b56f !important;
+}
+
+/* ---------- İÇERİK ORTALAMA / BOŞLUK ---------- */
+.panel-body,
+.card-body,
+.feature,
+.well,
+.table-responsive {
+    padding: 14px !important;
+}
+
+/* ---------- HAFİF PARILTI EFEKTİ ---------- */
+.panel::before,
+.card::before,
+.well::before {
+    content: "";
+    display: block;
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(to right, transparent, rgba(255,224,168,0.18), transparent);
+}
+
+/* ---------- MOBİL UYUM ---------- */
+@media (max-width: 768px) {
+    html, body {
+        background-attachment: scroll !important;
+        background-position: center top !important;
+    }
+
+    .panel,
+    .card,
+    .box,
+    .table,
+    .table-responsive,
+    .well {
+        border-radius: 12px !important;
+    }
+
+    h1, h2, h3, h4 {
+        font-size: 90% !important;
+    }
+}
