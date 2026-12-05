@@ -708,6 +708,28 @@ body {
 
 /* END V10 */
 
+/* V10.1 - LOGO SIZE FIX */
+
+.navbar-header > a > img {
+    width: 200px !important;
+    height: auto !important;
+    max-width: 200px !important;
+    max-height: 100px !important;
+    object-fit: contain !important;
+}
+
+/* MOBILE LOGO SIZE */
+
+@media (pointer: coarse), (max-width: 768px) {
+    .navbar-header > a > img {
+        width: 150px !important;
+        max-width: 150px !important;
+        max-height: 75px !important;
+        height: auto !important;
+    }
+}
+
+
 
 
 
