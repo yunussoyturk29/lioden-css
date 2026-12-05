@@ -1925,7 +1925,159 @@ img[src*="icon-beetle-gold.png"] {
 }
 
 /* END V17 */
+/* ======================================
+   V18 - DRAGON ORNAMENT DIVIDERS
+   ====================================== */
 
+/* SECTION HEADINGS */
+
+body .sidebar h3,
+body #player .top,
+body .container.main .table .top,
+body .container.main .panel-heading {
+    position: relative !important;
+    overflow: visible !important;
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+}
+
+/* GOLDEN DIVIDER LINE */
+
+body .sidebar h3::before,
+body #player .top::before,
+body .container.main .table .top::before,
+body .container.main .panel-heading::before {
+    content: "";
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: -1px;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transparent 0%,
+        #6f4923 15%,
+        #d9ae66 50%,
+        #6f4923 85%,
+        transparent 100%
+    );
+
+    box-shadow: 0 0 8px rgba(255, 175, 72, .35);
+}
+
+/* CENTER ORNAMENT */
+
+body .sidebar h3::after,
+body #player .top::after,
+body .container.main .table .top::after,
+body .container.main .panel-heading::after {
+    content: "✦";
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%);
+
+    font-size: 13px;
+    line-height: 1;
+    color: #f1cf94;
+
+    background: #111315;
+    padding: 0 8px;
+
+    text-shadow:
+        0 0 8px rgba(255, 191, 90, .45),
+        0 1px 3px #000;
+}
+
+/* MENU ORNAMENT */
+
+.navbar-nav > li > a {
+    position: relative !important;
+}
+
+.navbar-nav > li > a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 8px;
+    transform: translateX(-50%);
+
+    width: 0;
+    height: 2px;
+    border-radius: 999px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #dca75a,
+        #ffcb73,
+        #dca75a,
+        transparent
+    );
+
+    box-shadow: 0 0 8px rgba(255, 183, 79, .35);
+    transition: width .28s ease;
+}
+
+.navbar-nav > li > a:hover::after {
+    width: 68%;
+}
+
+/* DECORATIVE HORIZONTAL RULES */
+
+body .container.main hr {
+    border: 0 !important;
+    height: 1px !important;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #7b542c,
+        #efc378,
+        #7b542c,
+        transparent
+    ) !important;
+    box-shadow: 0 0 8px rgba(255, 184, 85, .18);
+}
+
+/* SOFT TITLE GLOW */
+
+body .sidebar h3,
+body #player .top,
+body .container.main .table .top,
+body .container.main .panel-heading {
+    text-shadow:
+        0 2px 3px #000,
+        0 0 8px rgba(255, 170, 74, .18) !important;
+}
+
+/* MOBILE */
+
+@media (pointer: coarse), (max-width: 768px) {
+
+    body .sidebar h3::after,
+    body #player .top::after,
+    body .container.main .table .top::after,
+    body .container.main .panel-heading::after {
+        font-size: 11px;
+        bottom: -9px;
+        padding: 0 6px;
+    }
+
+    .navbar-nav > li > a:hover::after {
+        width: 52%;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .navbar-nav > li > a::after {
+        transition: none !important;
+    }
+}
+
+/* END V18 */
 
 
 
