@@ -2513,6 +2513,112 @@ body::before {
 }
 
 /* END V21 */
+/* ======================================
+   V23 - DRAGON GUARDIANS
+   ====================================== */
+
+body .container.main {
+    position: relative !important;
+    overflow: visible !important;
+}
+
+/* GUARDIAN DRAGONS */
+
+body .container.main::before,
+body .container.main::after {
+    content: "";
+    position: fixed;
+    top: 145px;
+    width: 120px;
+    height: 120px;
+
+    background:
+        url("https://yunussoyturk29.github.io/lioden-css/dragon-corner.png")
+        center center / contain no-repeat;
+
+    pointer-events: none;
+    z-index: 15;
+    opacity: .88;
+
+    filter:
+        brightness(1.08)
+        drop-shadow(0 0 8px rgba(255,170,60,.30));
+}
+
+/* LEFT GUARDIAN */
+
+body .container.main::before {
+    left: 8px;
+    transform: scaleX(-1) rotate(-10deg);
+}
+
+/* RIGHT GUARDIAN */
+
+body .container.main::after {
+    right: 8px;
+    transform: rotate(10deg);
+}
+
+/* SOFT GLOW ANIMATION */
+
+body .container.main::before,
+body .container.main::after {
+    animation: guardianGlow 4.5s ease-in-out infinite;
+}
+
+@keyframes guardianGlow {
+    0%, 100% {
+        opacity: .72;
+        filter:
+            brightness(1)
+            drop-shadow(0 0 6px rgba(255,170,60,.22));
+    }
+
+    50% {
+        opacity: .96;
+        filter:
+            brightness(1.15)
+            drop-shadow(0 0 12px rgba(255,185,90,.42));
+    }
+}
+
+/* KEEP MAIN CONTENT ABOVE NORMAL FLOW */
+body .container.main > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* MOBILE VERSION */
+
+@media (pointer: coarse), (max-width: 768px) {
+
+    body .container.main::before,
+    body .container.main::after {
+        top: 118px;
+        width: 72px;
+        height: 72px;
+        opacity: .72;
+    }
+
+    body .container.main::before {
+        left: 4px;
+    }
+
+    body .container.main::after {
+        right: 4px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    body .container.main::before,
+    body .container.main::after {
+        animation: none !important;
+    }
+}
+
+/* END V23 */
 
 
 
