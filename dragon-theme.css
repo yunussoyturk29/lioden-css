@@ -659,6 +659,55 @@ body {
     }
 }
 
+/* V10 - DRAGON LIODEN LOGO */
+
+.navbar-header > a > img {
+    content: url("https://yunussoyturk29.github.io/lioden-css/dragon-logo.png") !important;
+
+    object-fit: contain !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+
+    filter: drop-shadow(0 0 6px rgba(255,100,0,.35));
+
+    animation: dragonLogoGlow 4s ease-in-out infinite;
+}
+
+@keyframes dragonLogoGlow {
+    0%, 100% {
+        filter: drop-shadow(0 0 4px rgba(255,100,0,.25));
+    }
+
+    50% {
+        filter: drop-shadow(0 0 10px rgba(255,130,0,.65));
+    }
+}
+
+/* HOVER EFFECT */
+
+.navbar-header > a > img:hover {
+    filter: brightness(1.15)
+        drop-shadow(0 0 12px #c66a25) !important;
+}
+
+/* MOBILE */
+
+@media (pointer: coarse), (max-width: 768px) {
+    .navbar-header > a > img {
+        object-fit: contain !important;
+        max-width: 100% !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .navbar-header > a > img {
+        animation: none !important;
+    }
+}
+
+/* END V10 */
+
 
 
 
