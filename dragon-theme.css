@@ -1670,6 +1670,177 @@ body .container.main div.mound-grid:hover::before {
 
 /* END V16 */
 
+/* ======================================
+   V16.1 - SILVER STARDUST
+   ====================================== */
+
+/* BEYAZ VE GUMUS PIRILTILAR */
+
+#fraOrganizationBlock,
+body .container.main div.cave-grid,
+body .container.main div.mound-grid {
+
+    --silver-stars:
+        radial-gradient(
+            circle,
+            #ffffff 0.7px,
+            rgba(220,225,235,.45) 1.5px,
+            transparent 3px
+        ),
+        radial-gradient(
+            circle,
+            #d5d5d5 1px,
+            transparent 2.5px
+        ),
+        radial-gradient(
+            circle,
+            #ffffff 0.5px,
+            rgba(255,255,255,.25) 2px,
+            transparent 4px
+        );
+
+}
+
+/* MAGARA KUTULARININ SIYAH ZEMINI */
+
+body .container.main div.cave-grid,
+body .container.main div.mound-grid {
+    background: #050607 !important;
+}
+
+/* KUTULARIN ICINDEKI PIRILTILAR */
+
+body .container.main div.cave-grid::before,
+body .container.main div.mound-grid::before {
+
+    background-image: var(--silver-stars) !important;
+
+    background-size:
+        29px 43px,
+        53px 71px,
+        89px 113px !important;
+
+    opacity: .85;
+
+    animation:
+        silverStarRise 8s linear infinite,
+        silverStarGlow 3s ease-in-out infinite !important;
+}
+
+/* KOMPLE MAGARA BOLUMU */
+
+body #fraOrganizationBlock {
+
+    position: relative !important;
+    display: flow-root !important;
+    isolation: isolate;
+
+    background-color: rgba(0,0,0,.30) !important;
+
+    border-radius: 6px !important;
+}
+
+/* TUM BOLUMUN HAREKETLI ARKA PLANI */
+
+body #fraOrganizationBlock::before {
+
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background-image: var(--silver-stars);
+
+    background-size:
+        37px 53px,
+        67px 89px,
+        109px 137px;
+
+    background-repeat: repeat;
+
+    opacity: .85;
+
+    animation:
+        silverStarRise 12s linear infinite,
+        silverStarGlow 4s ease-in-out infinite;
+}
+
+/* ALT BOLUMLER SAYDAM KALSIN */
+
+#fraCaveList,
+#fraMoundList {
+    background: transparent !important;
+}
+
+/* YUKARI DOGRU HAREKET */
+
+@keyframes silverStarRise {
+
+    from {
+        background-position:
+            0 0,
+            20px 0,
+            50px 0;
+    }
+
+    to {
+        background-position:
+            29px -215px,
+            73px -355px,
+            139px -565px;
+    }
+}
+
+/* YANIP SONEN BEYAZ ISIKLAR */
+
+@keyframes silverStarGlow {
+
+    0%, 100% {
+        opacity: .35;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+/* FARE ILE UZERINE GELINCE */
+
+body .container.main div.cave-grid:hover::before,
+body .container.main div.mound-grid:hover::before {
+    filter: brightness(1.5);
+}
+
+/* TELEFON UYUMLULUGU */
+
+@media (pointer: coarse), (max-width: 768px) {
+
+    body #fraOrganizationBlock::before {
+        animation-duration: 16s, 5s;
+    }
+
+    body .container.main div.cave-grid::before,
+    body .container.main div.mound-grid::before {
+        animation-duration: 12s, 4s !important;
+    }
+}
+
+/* HAREKET AZALTMA AYARI */
+
+@media (prefers-reduced-motion: reduce) {
+
+    body #fraOrganizationBlock::before,
+    body .container.main div.cave-grid::before,
+    body .container.main div.mound-grid::before {
+        animation: none !important;
+        opacity: .6;
+    }
+}
+
+/* END V16.1 */
+
+
 
 
 
