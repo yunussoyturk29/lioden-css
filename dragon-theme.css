@@ -2229,7 +2229,62 @@ body .sidebar .panel::after {
         inset: -3px -3px 3px 3px;
     }
 }
+/* V19.2 - SIDEBAR LINE ALIGN FIX */
 
+/* panel dış taşmasını daha kontrollü yap */
+body .sidebar .panel {
+    overflow: visible !important;
+}
+
+/* ejderha köşesini biraz içeri al */
+body .sidebar .panel::after {
+    inset: -4px -4px 4px 4px !important;
+    background-position:
+        top right,
+        top left,
+        top left,
+        bottom right,
+        bottom right !important;
+}
+
+/* başlık alt çizgileri ve yıldız hizası */
+body .sidebar h3 {
+    position: relative !important;
+    margin-bottom: 14px !important;
+    padding-bottom: 10px !important;
+}
+
+body .sidebar h3::before {
+    left: 10px !important;
+    right: 10px !important;
+    bottom: -1px !important;
+}
+
+body .sidebar h3::after {
+    bottom: -9px !important;
+    padding: 0 6px !important;
+}
+
+/* panel ile başlık arasında daha temiz hizalama */
+body .sidebar .panel {
+    margin-top: 8px !important;
+}
+
+/* mobil düzeltme */
+@media (pointer: coarse), (max-width: 768px) {
+    body .sidebar .panel::after {
+        inset: -2px -2px 4px 4px !important;
+    }
+
+    body .sidebar h3::before {
+        left: 8px !important;
+        right: 8px !important;
+    }
+
+    body .sidebar h3::after {
+        bottom: -8px !important;
+    }
+}
 
 
 
