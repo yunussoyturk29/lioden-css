@@ -1728,8 +1728,8 @@ body .container.main div.mound-grid:hover::before {
 body .container.main div.cave-grid,
 body .container.main div.mound-grid {
 
-    --silver-stars:
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='126' height='96' viewBox='0 0 126 96'%3E%3Cpath fill='white' d='M18 4 Q19 11 26 12 Q19 13 18 20 Q17 13 10 12 Q17 11 18 4Z'/%3E%3Cpath fill='silver' d='M84 46 Q85 51 90 52 Q85 53 84 58 Q83 53 78 52 Q83 51 84 46Z'/%3E%3Cpath fill='white' opacity='.65' d='M42 74 L43 78 L47 79 L43 80 L42 84 L41 80 L37 79 L41 78Z'/%3E%3C/svg%3E");
+    --gold-stars:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='126' height='96' viewBox='0 0 126 96'%3E%3Cpath fill='%23ffd54f' d='M18 4 Q19 11 26 12 Q19 13 18 20 Q17 13 10 12 Q17 11 18 4Z'/%3E%3Cpath fill='%23ffca28' d='M84 46 Q85 51 90 52 Q85 53 84 58 Q83 53 78 52 Q83 51 84 46Z'/%3E%3Cpath fill='%23fff59d' opacity='.75' d='M42 74 L43 78 L47 79 L43 80 L42 84 L41 80 L37 79 L41 78Z'/%3E%3C/svg%3E");
 
 }
 
@@ -1739,16 +1739,16 @@ body .container.main div.cave-grid::before,
 body .container.main div.mound-grid::before {
 
     background-image:
-        var(--silver-stars),
-        var(--silver-stars) !important;
+        var(--gold-stars),
+        var(--gold-stars) !important;
 
     background-size:
         126px 96px,
         189px 144px !important;
 
     filter:
-        drop-shadow(0 0 3px white)
-        drop-shadow(0 0 5px #aaaaaa);
+        drop-shadow(0 0 3px #ffd54f)
+        drop-shadow(0 0 6px #ffb300);
 
     animation:
         enchantedStarDrift 14s linear infinite,
@@ -1760,16 +1760,16 @@ body .container.main div.mound-grid::before {
 body #fraOrganizationBlock::before {
 
     background-image:
-        var(--silver-stars),
-        var(--silver-stars) !important;
+        var(--gold-stars),
+        var(--gold-stars) !important;
 
     background-size:
         126px 96px,
         189px 144px !important;
 
     filter:
-        drop-shadow(0 0 3px white)
-        drop-shadow(0 0 5px #aaaaaa);
+        drop-shadow(0 0 3px #ffd54f)
+        drop-shadow(0 0 6px #ffb300);
 
     animation:
         enchantedStarDrift 18s linear infinite,
@@ -1820,7 +1820,7 @@ body #fraOrganizationBlock::before {
             20s, 4s !important;
 
         filter:
-            drop-shadow(0 0 2px white);
+            drop-shadow(0 0 2px #ffd54f);
     }
 
 }
@@ -1840,7 +1840,7 @@ body #fraOrganizationBlock::before {
 
 }
 
-/* END V16.2 */
+/* END V16.3 */
 
 
 
