@@ -2430,6 +2430,90 @@ body .sidebar h3::after {
 
 /* END V20 */
 
+/* ======================================
+   V21 - DRAGON LIVING ATMOSPHERE
+   ====================================== */
+
+body::before {
+    content: "" !important;
+    display: block !important;
+    position: fixed !important;
+    inset: 0 !important;
+
+    pointer-events: none !important;
+    z-index: 9998 !important;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 85%,
+            rgba(200,195,185,.16),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 75% 65%,
+            rgba(190,185,175,.12),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 50% 100%,
+            rgba(180,175,165,.18),
+            transparent 45%
+        );
+
+    background-size: 180% 100%;
+
+    animation:
+        dragonAtmosphere 35s ease-in-out infinite alternate;
+}
+
+/* MOVING FOG */
+
+@keyframes dragonAtmosphere {
+
+    0% {
+        background-position:
+            0% center,
+            100% center,
+            20% center;
+
+        opacity: .45;
+    }
+
+    50% {
+        opacity: .75;
+    }
+
+    100% {
+        background-position:
+            100% center,
+            0% center,
+            80% center;
+
+        opacity: .45;
+    }
+}
+
+/* MOBILE ATMOSPHERE */
+
+@media (pointer: coarse), (max-width: 768px) {
+
+    body::before {
+        animation-duration: 45s;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    body::before {
+        animation: none !important;
+        opacity: .35;
+    }
+}
+
+/* END V21 */
+
 
 
 
