@@ -729,6 +729,28 @@ body {
     }
 }
 
+/* V10.2 - MOBILE DRAGON LOGO */
+
+@media (pointer: coarse), (max-width: 768px) {
+
+    .navbar-header > a > img {
+        display: none !important;
+    }
+
+    .navbar.navbar-default {
+        background-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-logo.png") !important;
+
+        background-color: #101215 !important;
+        background-size: 210px auto !important;
+        background-position: center 8px !important;
+        background-repeat: no-repeat !important;
+
+        padding-top: 100px !important;
+    }
+}
+
+/* END V10.2 */
+
 
 
 
