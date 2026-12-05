@@ -2620,6 +2620,124 @@ body .container.main > * {
 
 /* END V23 */
 
+/* ======================================
+   V23.1 - ROYAL DRAGON GUARDIANS
+   ====================================== */
+
+/* GUARDIAN SETTINGS */
+
+body .container.main::before,
+body .container.main::after {
+    content: "";
+    display: none;
+    position: fixed;
+    bottom: 15px;
+
+    width: clamp(0px,
+        calc((100vw - 1170px) / 2 - 12px),
+        230px);
+
+    height: 65vh;
+    max-height: 480px;
+
+    background-size: contain;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+
+    pointer-events: none;
+    z-index: 15;
+
+    filter: drop-shadow(
+        0 0 10px rgba(255,160,45,.35)
+    );
+
+    animation: royalGuardianBreath
+        6s ease-in-out infinite;
+}
+
+/* LEFT DRAGON */
+
+body .container.main::before {
+    left: 5px;
+
+    background-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-guardian-left.png");
+}
+
+/* RIGHT DRAGON */
+
+body .container.main::after {
+    right: 5px;
+
+    background-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-guardian-right.png");
+
+    animation-delay: -3s;
+}
+
+/* DESKTOP DISPLAY */
+
+@media (min-width: 1320px) and (pointer: fine) {
+
+    body .container.main::before,
+    body .container.main::after {
+        display: block;
+    }
+}
+
+/* SOFT BREATHING ANIMATION */
+
+@keyframes royalGuardianBreath {
+
+    0%, 100% {
+        transform: translateY(0);
+        filter: brightness(.95)
+            drop-shadow(0 0 6px #bc762744);
+    }
+
+    50% {
+        transform: translateY(-5px);
+        filter: brightness(1.12)
+            drop-shadow(0 0 12px #ffb34866);
+    }
+}
+
+/* MOBILE AND SMALL SCREENS */
+
+@media (max-width: 1319px), (pointer: coarse) {
+
+    body .container.main::before,
+    body .container.main::after {
+        display: none !important;
+    }
+
+    .col-md-9 h1:first-of-type {
+        background-image:
+            url("https://yunussoyturk29.github.io/lioden-css/dragon-guardian-left.png"),
+            url("https://yunussoyturk29.github.io/lioden-css/dragon-guardian-right.png");
+
+        background-position:
+            left 5px bottom 5px,
+            right 5px bottom 5px;
+
+        background-size:
+            auto 42px,
+            auto 42px;
+
+        background-repeat: no-repeat;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    body .container.main::before,
+    body .container.main::after {
+        animation: none !important;
+    }
+}
+
+/* END V23.1 */
+
 
 
 
