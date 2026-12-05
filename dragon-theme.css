@@ -2203,6 +2203,33 @@ body .sidebar .btn {
 
 /* END V19 */
 
+/* V19.1 - DRAGON CORNER ENHANCEMENT */
+
+body .sidebar .panel {
+    --dragon-corner-size: 65px;
+    overflow: visible !important;
+}
+
+body .sidebar .panel::after {
+    inset: -7px -7px 3px 3px;
+
+    filter:
+        brightness(1.25)
+        drop-shadow(0 0 5px rgba(255,170,60,.40));
+}
+
+/* MOBILE */
+
+@media (pointer: coarse), (max-width: 768px) {
+    body .sidebar .panel {
+        --dragon-corner-size: 45px;
+    }
+
+    body .sidebar .panel::after {
+        inset: -3px -3px 3px 3px;
+    }
+}
+
 
 
 
