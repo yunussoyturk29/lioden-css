@@ -751,6 +751,33 @@ body {
 
 /* END V10.2 */
 
+/* V10.3 - MOBILE HEADER POLISH */
+
+@media (pointer: coarse), (max-width: 768px) {
+
+    .navbar.navbar-default {
+        padding-top: 0 !important;
+        min-height: 100px !important;
+        background-size: 220px auto !important;
+        background-position: center 5px !important;
+    }
+
+    .navbar-header {
+        min-height: 100px !important;
+    }
+
+    .navbar-toggle {
+        margin-top: 32px !important;
+        margin-right: 15px !important;
+    }
+
+    .col-md-9 h1:first-of-type {
+        font-size: 24px !important;
+        letter-spacing: 2px !important;
+    }
+}
+
+
 
 
 
