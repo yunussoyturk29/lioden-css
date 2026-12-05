@@ -1415,6 +1415,17 @@ body .container.main table.table:has(#lion_image) {
 
 }
 
+/* V15.6 - THRONE ZOOM FIX */
+
+@media (min-width: 769px) and (pointer: fine) {
+
+    body .container.main table.table:has(#lion_image) {
+        background-size: 175% auto !important;
+        background-position: 100% center !important;
+    }
+
+}
+
 
 
 
