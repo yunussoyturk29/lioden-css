@@ -490,5 +490,146 @@ body {
 
 /* END V8 */
 
+/* ======================================
+   V9 - DRAGON FIRE ANIMATION
+   ====================================== */
+
+.col-md-9 h1:first-of-type {
+    position: relative !important;
+    animation: dragonTitleGlow 3s ease-in-out infinite alternate;
+}
+
+/* BANNER FRAME */
+
+.col-md-9 h1:first-of-type::before {
+    border-color: #bb8545 !important;
+    box-shadow:
+        0 0 0 2px #21160e,
+        0 0 0 3px #79512d,
+        0 0 22px rgba(255, 95, 0, .22) !important;
+}
+
+/* FIRE LIGHT AND SPARKS */
+
+.col-md-9 h1:first-of-type::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    aspect-ratio: 3 / 1;
+    pointer-events: none;
+    border-radius: 5px;
+
+    background-image:
+        radial-gradient(
+            ellipse at 48% 65%,
+            rgba(255, 156, 35, .40),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle,
+            #ffd68a 1px,
+            transparent 2px
+        ),
+        radial-gradient(
+            circle,
+            #ff7b22 1px,
+            transparent 3px
+        );
+
+    background-size:
+        100% 100%,
+        67px 83px,
+        113px 127px;
+
+    background-repeat:
+        no-repeat,
+        repeat,
+        repeat;
+
+    mask-image: radial-gradient(
+        ellipse at 50% 60%,
+        black 5%,
+        transparent 65%
+    );
+
+    mix-blend-mode: screen;
+
+    animation:
+        dragonFireLight 3s linear infinite;
+}
+
+/* MOVING FIRE LIGHT */
+
+@keyframes dragonFireLight {
+    0% {
+        background-position:
+            center, 0 0, 0 0;
+        opacity: .35;
+    }
+
+    50% {
+        opacity: .85;
+    }
+
+    100% {
+        background-position:
+            center, 67px -83px, 113px -127px;
+        opacity: .35;
+    }
+}
+
+/* ANIMATED GOLD TITLE */
+
+@keyframes dragonTitleGlow {
+    from {
+        text-shadow:
+            0 2px 3px #000,
+            0 0 6px #a64c16;
+    }
+
+    to {
+        text-shadow:
+            0 2px 3px #000,
+            0 0 12px #f99738,
+            0 0 25px #b7470d;
+    }
+}
+
+/* HOVER EFFECT */
+
+.col-md-9 h1:first-of-type:hover::before {
+    box-shadow:
+        0 0 25px rgba(255, 110, 0, .50),
+        0 0 40px rgba(255, 70, 0, .15) !important;
+}
+
+/* MOBILE PERFORMANCE */
+
+@media (pointer: coarse), (max-width: 768px) {
+
+    .col-md-9 h1:first-of-type::after {
+        animation: none !important;
+        opacity: .45;
+    }
+
+    .col-md-9 h1:first-of-type {
+        animation: none !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .col-md-9 h1:first-of-type,
+    .col-md-9 h1:first-of-type::before,
+    .col-md-9 h1:first-of-type::after {
+        animation: none !important;
+    }
+}
+
+/* END V9 */
+
+
 
 
