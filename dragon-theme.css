@@ -1398,7 +1398,11 @@ body .container.main table.table:has(#lion_image) .right {
 body .container.main table.table:has(#lion_image) .top {
     background: rgba(30, 20, 12, 0.55) !important;
 }
+/* V15.3 - THRONE POSITION FIX */
 
+body .container.main table.table:has(#lion_image) {
+    background-position: 42% center !important;
+}
 
 
 
