@@ -429,4 +429,66 @@ body {
     }
 }
 
+/* V8 - FIRE DRAGON HEADER */
+
+.col-md-9 h1:first-of-type::before {
+    content: "";
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 1;
+    margin-bottom: 18px;
+
+    background-image: url("https://yunussoyturk29.github.io/lioden-css/dragon-header.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 1px solid #a87b42;
+    border-radius: 5px;
+
+    box-shadow:
+        0 0 20px rgba(255,100,0,.25),
+        0 5px 15px rgba(0,0,0,.6);
+
+    animation: dragonFireGlow 4s ease-in-out infinite;
+}
+
+@keyframes dragonFireGlow {
+    0%, 100% {
+        filter: brightness(1);
+    }
+    50% {
+        filter: brightness(1.12);
+    }
+}
+
+/* DEN TITLE */
+
+.col-md-9 h1:first-of-type {
+    text-align: center !important;
+    color: #f4ce91 !important;
+    text-shadow:
+        0 0 8px #a64c16,
+        0 0 20px rgba(255,100,0,.5) !important;
+}
+
+/* MOBILE */
+
+@media (pointer: coarse), (max-width: 768px) {
+    .col-md-9 h1:first-of-type::before {
+        aspect-ratio: 3 / 1;
+        background-size: contain;
+        animation: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .col-md-9 h1:first-of-type::before {
+        animation: none;
+    }
+}
+
+/* END V8 */
+
+
 
