@@ -1263,6 +1263,120 @@ body .container.main div.mound-grid:hover {
 
 /* END V13 */
 
+/* ======================================
+   V15 - DRAGON THRONE
+   ====================================== */
+
+/* ROYAL THRONE ROOM */
+
+body .container.main table.table:has(#lion_image) {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10,10,12,.20),
+            rgba(10,10,12,.15)
+        ),
+        url("https://yunussoyturk29.github.io/lioden-css/dragon-throne.png")
+        center center / cover no-repeat !important;
+
+    border: 2px solid #bc8e49 !important;
+    border-radius: 6px !important;
+
+    box-shadow:
+        0 0 0 3px #171310,
+        0 0 0 4px #795329,
+        0 0 25px rgba(255,100,0,.30) !important;
+}
+
+/* TRANSPARENT ROYAL TABLE */
+
+body .container.main table.table:has(#lion_image) td {
+    background: rgba(10,10,12,.35) !important;
+    border-color: rgba(195,145,76,.40) !important;
+}
+
+/* KING NAME */
+
+body .container.main table.table:has(#lion_image) .top {
+    background: linear-gradient(
+        90deg,
+        #21150e,
+        #64401f,
+        #21150e
+    ) !important;
+
+    color: #f5d49d !important;
+    font-size: 21px !important;
+    letter-spacing: 2px !important;
+    padding: 14px !important;
+
+    text-shadow:
+        0 2px 3px #000,
+        0 0 10px #be681f !important;
+
+    border-bottom: 2px solid #c59b58 !important;
+}
+
+/* ROYAL PORTRAIT FRAME */
+
+#lion_image {
+    border: 3px solid #c39a58 !important;
+    border-radius: 4px !important;
+
+    box-shadow:
+        0 0 0 3px #21170e,
+        0 0 0 5px #936331,
+        0 0 0 6px #e3b873,
+        0 0 25px rgba(255,120,0,.35) !important;
+}
+
+/* KING STATISTICS */
+
+body .container.main table.table:has(#lion_image) .left,
+body .container.main table.table:has(#lion_image) .right {
+
+    background: rgba(12,13,15,.72) !important;
+
+    color: #f4d5a2 !important;
+
+    text-shadow: 0 1px 3px #000 !important;
+}
+
+/* KEEP LION IMAGE LAYERS CLEAN */
+
+#lion_image img {
+    box-shadow: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+}
+
+/* MOBILE THRONE */
+
+@media (pointer: coarse), (max-width: 768px) {
+
+    body .container.main table.table:has(#lion_image) {
+        background-position: 70% center !important;
+        background-size: cover !important;
+    }
+
+    body .container.main table.table:has(#lion_image) .top {
+        font-size: 17px !important;
+        letter-spacing: 1px !important;
+        padding: 10px !important;
+    }
+
+    #lion_image {
+        border-width: 2px !important;
+        box-shadow:
+            0 0 0 2px #21170e,
+            0 0 0 3px #c39a58,
+            0 0 12px #a64c1644 !important;
+    }
+}
+
+/* END V15 */
+
+
 
 
 
